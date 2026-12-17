@@ -18,7 +18,7 @@ escribe el análisis y las conclusiones. Todo queda en `DECLARACION_IA.md`.
       escribir. Si se agrega un nodo3 o se cargan datos grandes en las VM, crear los discos nuevos en D
       (`iniciar_cluster.ps1 -CarpetaDiscos`).
 - [x] Mover el proyecto a `D:\TRABAJO-3-INFRAESTRUCTURA\proyecto-final` (24-nov-2026).
-- [ ] Crear el repositorio en GitHub y hacer el primer commit.
+- [x] Crear el repositorio en GitHub y hacer el primer commit (17-dic-2026: https://github.com/Channels05/lago-urgencias, público).
 - [x] ~~Descargar el DEIS por partes~~: con 223 GB libres en D ya no hace falta (26-nov-2026).
 - [x] Revisar que el clúster de la Guía 2 sigue arrancando (sí; se usó en todas las mediciones): `.\cluster\iniciar_cluster.ps1 -SinVentana`.
 - [ ] Cruzar fechas con el proyecto de Visualización de datos (entrega 2-dic-2026), que usa los mismos datos.
@@ -189,7 +189,7 @@ región-semana 67 s (2.444 archivos). Las particiones muy finas ya tienen su cos
 - [x] Evidencias: captura de las 3 VM (`evidencias/D_tres_vm.png`, 16-dic-2026, también en el anexo A del informe) y
       logs de despliegue, corridas y fallas en `evidencias/`.
 - [ ] Demo en vivo (si se pide), con la secuencia ensayada en el README y el notebook enchufado.
-- [ ] Repositorio **público** o con el profesor invitado **antes** de entregar el enlace
+- [x] Repositorio **público** o con el profesor invitado **antes** de entregar el enlace
       (en la Guía 2 quedó privado).
 - [ ] No reescribir el historial después del plazo (en la Guía 1 el commit único quedó con
       fecha posterior a la entrega).

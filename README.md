@@ -59,6 +59,8 @@ un solo equipo.
 Documentos de trabajo: [PLAN.md](PLAN.md) (fases y tareas), [DECISIONES.md](DECISIONES.md)
 (lo que decide Felipe, con su justificación) y [DECLARACION_IA.md](DECLARACION_IA.md).
 
+Repositorio: https://github.com/Channels05/lago-urgencias
+
 ## Uso (lo que ya funciona)
 
 ```powershell
