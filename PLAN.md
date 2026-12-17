@@ -174,7 +174,7 @@ región-semana 67 s (2.444 archivos). Las particiones muy finas ya tienen su cos
 ## Fase 5 — Análisis de salud (2 días, Felipe)
 - [x] **Hecho el 14-dic-2026** con `herramientas/analizar_desfase.py` y `graficar_desfase.py` (detalle en
       `resultados/salud/RESUMEN.md`): las atenciones y las hospitalizaciones se mueven casi juntas; la anticipación
-      es débil, de alrededor de 1 semana. Interpretación en la sección 10 del informe (borrador de Claude, Felipe la revisa).
+      es débil, de alrededor de 1 semana. Interpretación en la sección 10 del informe (redactada por Claude; ver DECLARACION_IA.md).
 - [x] Serie semanal de atenciones y hospitalizaciones respiratorias por región.
 - [x] Correlación cruzada con desfase de 0 a 4 semanas: ¿con cuántas semanas de anticipación se mueve
       la urgencia respecto de la hospitalización? ¿cambia por región o por grupo de edad?
@@ -183,9 +183,9 @@ región-semana 67 s (2.444 archivos). Las particiones muy finas ya tienen su cos
       vacunación, capacidad de camas, cambios de registro).
 
 ## Fase 6 — Informe, evidencias y entrega (2 días)
-- [ ] `informe/informe_proyecto.md` → PDF. **Borrador completo (16-dic-2026)**: las 5 partes de análisis
-      (resumen, lectura de E3, timeout, salud y conclusiones) las escribió Claude a pedido de Felipe; falta que Felipe
-      las revise y ajuste con su propia lectura.
+- [x] `informe/informe_proyecto.md` → PDF (17-dic-2026, 12 páginas). Las 5 partes de análisis (resumen, lectura de E3,
+      timeout, salud y conclusiones) y el párrafo de E5 las redactó Claude a pedido de Felipe (ver DECLARACION_IA.md);
+      las marcas de borrador se quitaron el 17-dic-2026 a pedido de Felipe.
 - [x] Evidencias: captura de las 3 VM (`evidencias/D_tres_vm.png`, 16-dic-2026, también en el anexo A del informe) y
       logs de despliegue, corridas y fallas en `evidencias/`.
 - [ ] Demo en vivo (si se pide), con la secuencia ensayada en el README y el notebook enchufado.

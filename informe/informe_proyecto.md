@@ -4,11 +4,8 @@ Felipe Canales Huerta — Infraestructura para Ciencia de Datos (INFB6074), UTEM
 
 Repositorio con el código, los datos preparados, los resultados y las evidencias: https://github.com/Channels05/lago-urgencias
 
-<!-- BORRADOR (16-dic-2026). Las 5 partes marcadas «Borrador de Claude» las escribió Claude a pedido de Felipe; falta su revisión. -->
-
 ## 1. Resumen
 
-<!-- Borrador de Claude (16-dic-2026), por revisar: ver DECLARACION_IA.md -->
 Cada invierno las consultas respiratorias saturan las urgencias. Este proyecto pregunta si el aumento de atenciones
 respiratorias anticipa las hospitalizaciones respiratorias de las semanas siguientes. Para responderlo se integraron las
 8 bases anuales de urgencias del DEIS (2018-2025, 52,1 millones de filas) en un data lake en MinIO, con particiones
@@ -142,7 +139,6 @@ archivos) es 4 veces más lento que un solo nodo: coordinar cada tarea cuesta 5 
 
 ![Figura 3: la misma consulta en cada motor](../resultados/graficos/E3_1_motores.png)
 
-<!-- Borrador de Claude (16-dic-2026), por revisar: ver DECLARACION_IA.md -->
 **Por qué el clúster propio es más lento.** La diferencia no viene de distribuir, sino de cómo procesa cada nodo. Los
 workers son VM de 1 vCPU y 256 MB, con Python sin dependencias: descargan la partición en csv.gz, la descomprimen y
 leen cada fila como texto, una por una. Así cada worker procesa unas 210 mil filas por segundo. DuckDB, en cambio, lee
@@ -158,7 +154,6 @@ repartidos en varias máquinas y moverlos cuesta más que procesarlos donde est�
 Arrow sobre Parquet, y correr en máquinas físicas distintas. El reparto de tareas y la reasignación que se construyeron
 aquí siguen sirviendo igual.
 
-<!-- Borrador de Claude (17-dic-2026), por revisar: ver DECLARACION_IA.md -->
 **E5. Asistente con IA.** La IA no calcula. Lee la pregunta y elige una de 11 consultas sobre 22 indicadores, con sus
 parámetros; el programa la ejecuta con DuckDB sobre el Parquet del lago, y la IA redacta la respuesta con ese resultado.
 Antes de mostrarla, el programa revisa que cada cifra del texto esté en el resultado; si alguna no está, reemplaza el
@@ -195,7 +190,6 @@ Son solo una referencia: sin fallas, el tiempo del clúster varía más que eso 
 
 ![Figura 4: costo de cada falla](../resultados/graficos/E4_1_fallas.png)
 
-<!-- Borrador de Claude (16-dic-2026), por revisar: ver DECLARACION_IA.md -->
 **Qué timeout elegir.** El timeout debe ser mayor que la tarea normal más larga, con margen para la variación entre
 corridas. Con los datos chicos las tareas duran milisegundos y bastan 2 s: una VM congelada cuesta +1,4 s, contra
 +4,4 s con 5 s. Con los datos completos la tarea más larga de E3 duró 18 s, así que 60 s (más de 3 veces) es razonable:
@@ -264,7 +258,6 @@ mejora es de solo 2,9 %. Por región, el error a 1 semana baja en 14 de 16; sube
 En síntesis: las atenciones y las hospitalizaciones suben casi juntas, y las atenciones aportan una anticipación pequeña,
 de una semana aproximadamente.
 
-<!-- Borrador de Claude (16-dic-2026), por revisar: ver DECLARACION_IA.md -->
 **¿Le sirve a un equipo de gestión de camas?** Como apoyo, no como base. Las atenciones de una semana explican bien
 las hospitalizaciones, pero casi al mismo tiempo: la anticipación es de cerca de una semana, y el pronóstico a 1 semana
 mejora 8,5 %, a 4 semanas solo 2,9 %. Sirve como señal temprana de que la ola empezó, no para planificar camas con un
@@ -302,7 +295,6 @@ factores se midió.
 
 ## 12. Conclusiones
 
-<!-- Borrador de Claude (16-dic-2026), por revisar: ver DECLARACION_IA.md -->
 **Respuesta a la pregunta de salud.** Sí, pero muy poco: el aumento de atenciones respiratorias anticipa las
 hospitalizaciones respiratorias en cerca de una semana, con una ventaja pequeña que solo se distingue con claridad en
 Metropolitana, Ñuble y Maule. En la práctica, las dos suben casi al mismo tiempo.
