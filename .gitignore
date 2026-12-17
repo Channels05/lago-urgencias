@@ -35,6 +35,3 @@ pruebas/trabajo/
 # Datos de los experimentos (se regeneran)
 datos/e1/
 resultados/.fin_medicion
-
-# Discurso personal de la presentación (queda solo en el equipo de Felipe)
-docs/discurso.md

@@ -1,11 +1,15 @@
 // Genera docs/presentacion_final.pptx: 6 diapositivas para acompañar la demo en vivo del panel.
 // Uso (con pptxgenjs instalado):  node herramientas/generar_presentacion.js
+// Si existe docs/notas_presentacion.json (local, no se sube), genera además docs/presentacion_con_notas.pptx.
 // Cifras: informe/informe_proyecto.md, resultados/E3_speedup.md y resultados/salud/RESUMEN.md (revisadas el 17-12-2026).
+const fs = require("fs");
 const path = require("path");
 const pptxgen = require("pptxgenjs");
 
 const RAIZ = path.resolve(__dirname, "..");
 const SALIDA = path.join(RAIZ, "docs", "presentacion_final.pptx");
+const SALIDA_NOTAS = path.join(RAIZ, "docs", "presentacion_con_notas.pptx");
+const ARCHIVO_NOTAS = path.join(RAIZ, "docs", "notas_presentacion.json");
 const APLICAR_TEMA = process.env.APLICAR_TEMA;   // ruta a apply_theme.js del skill pptx (opcional)
 
 const THEME = {
@@ -19,7 +23,9 @@ const THEME = {
   },
 };
 
+function construir(NOTAS) {
 const pres = new pptxgen();
+const nota = (sl, i) => { if (NOTAS) sl.addNotes(NOTAS[i]); };
 pres.layout = "LAYOUT_WIDE";                         // 13,333 × 7,5 pulgadas
 pres.author = "Felipe Canales Huerta";
 pres.title = "Proyecto final INFB6074: lago de urgencias";
@@ -84,10 +90,7 @@ s.addText("Felipe Canales Huerta · Infraestructura para Ciencia de Datos (INFB6
   x: 0.8, y: 4.0, w: 11.7, h: 0.45, fontSize: 16, color: C.background1, margin: 0, isTextBox: true, objectName: "Autor" });
 [["52,1 M", "filas de atenciones de urgencia (DEIS)"], ["16", "regiones de Chile"], ["2018–2025", "8 años de datos abiertos"]]
   .forEach(([n, e], i) => cifra(s, 0.8 + i * 4.0, 5.2, 3.6, n, e, C.accent4, C.background1, 40));
-s.addNotes("Cada invierno las urgencias se llenan por enfermedades respiratorias y después faltan camas. Mi pregunta: " +
-  "¿las consultas respiratorias en urgencia anticipan las hospitalizaciones de las semanas siguientes? Usé los datos " +
-  "abiertos del DEIS de 2018 a 2025: 52,1 millones de filas de las 16 regiones. Tres partes: lago en MinIO, MapReduce " +
-  "propio en tres máquinas virtuales e IA local en español.");
+nota(s, 0);
 
 // ---------- 2. Arquitectura ----------
 pres.addSection({ title: "Proyecto" });
@@ -127,8 +130,7 @@ s.addText([{ text: "Panel web local (127.0.0.1:8050): ", options: { bold: true, 
            { text: "verificar el lago, explorar datos, correr el clúster, provocar fallas y preguntar a la IA",
              options: { color: C.text1 } }],
           { x: 0.85, y: 5.9, w: 11.6, h: 0.75, fontSize: 16, margin: 0, valign: "middle", isTextBox: true, objectName: "Texto panel" });
-s.addNotes("El original se guarda tal cual; desde él se generan csv.gz para las máquinas virtuales y Parquet para los " +
-  "demás motores. 128 particiones, cada una con su firma SHA-256. Demo: sección 1, Verificar integridad (275 de 275).");
+nota(s, 1);
 
 // ---------- 3. Resultado de salud ----------
 s = pres.addSlide({ masterName: "CONTENIDO", sectionTitle: "Proyecto" });
@@ -141,10 +143,7 @@ s.addText("Correlación de Pearson, 416 semanas; IC 95 % por bootstrap por bloqu
 cifra(s, 8.7, 1.6, 4.0, "0,83 → 0,85", "correlación en la misma semana y una semana después", C.accent1, C.text1, 40);
 cifra(s, 8.7, 3.25, 4.0, "3 de 16", "regiones donde la ventaja es clara: Metropolitana, Ñuble y Maule", C.accent2, C.text1, 40);
 cifra(s, 8.7, 4.9, 4.0, "−8,5 %", "error al pronosticar la semana siguiente si se suman las atenciones", C.accent1, C.text1, 40);
-s.addNotes("La correlación es 0,83 en la misma semana y 0,85 una semana después: hay anticipación, pero débil. " +
-  "Sirve como señal temprana de que empezó la ola, no para planificar camas con un mes. En la pandemia las atenciones " +
-  "respiratorias bajaron de 5,0 a 1,2 millones, pero de cada 100 se hospitalizaron 2,87 (1,75 en 2019). " +
-  "Demo: sección 2, atenciones respiratorias y luego hospitalizaciones.");
+nota(s, 2);
 
 // ---------- 4. Clúster y tolerancia a fallas ----------
 s = pres.addSlide({ masterName: "CONTENIDO", sectionTitle: "Proyecto" });
@@ -175,9 +174,7 @@ s.addText([
      isTextBox: true, objectName: "Texto falla" });
 cifra(s, 7.5, 4.45, 2.4, "100 %", "consultas completas e idénticas a la referencia", C.accent1, C.text1, 40);
 cifra(s, 10.3, 4.45, 2.4, "60 s", "timeout por tarea; la más larga duró 18 s", C.accent1, C.text1, 40);
-s.addNotes("Cada worker recibe un enlace prefirmado: las máquinas nunca tienen la clave del lago. Demo: sección 3, " +
-  "Correr (verde: mismo resultado que DuckDB) y luego Provocar falla: se apaga nodo2 a la mitad, su tarea se " +
-  "reasigna y el resultado vuelve a ser idéntico.");
+nota(s, 3);
 
 // ---------- 5. ¿Conviene repartir? ----------
 s = pres.addSlide({ masterName: "CONTENIDO", sectionTitle: "Proyecto" });
@@ -207,9 +204,7 @@ s.addChart(pres.charts.BAR, [{
   valAxisLabelColor: THEME.colors.accent5, valAxisLabelFontSize: 11, valAxisLabelFontFace: "+mn-lt",
   valGridLine: { color: "D9E3E7", size: 0.75 }, catGridLine: { style: "none" },
 });
-s.addNotes("Con dos workers el clúster es 1,60 veces más rápido; lo repetí 5 veces porque una sola corrida había dado " +
-  "1,30. Pero DuckDB hace lo mismo en 0,3 s. No es por repartir: es cómo procesa cada nodo. Distribuir conviene " +
-  "cuando los datos no caben en un equipo. Demo: sección 4, Correr DuckDB.");
+nota(s, 4);
 
 // ---------- 6. Cierre ----------
 pres.addSection({ title: "Cierre" });
@@ -235,15 +230,23 @@ s.addText([
 ], { x: 0.6, y: 5.0, w: 12.1, h: 0.6, fontSize: 16, margin: 0, isTextBox: true, objectName: "Límites" });
 s.addText("Gracias · ¿Preguntas?", { x: 0.6, y: 5.95, w: 12.1, h: 0.8, fontSize: 28, bold: true, color: C.accent3,
                                       margin: 0, isTextBox: true, objectName: "Gracias" });
-s.addNotes("Tres ideas: anticipan poco; resultado correcto aunque se caiga una máquina; repartir solo conviene cuando " +
-  "un equipo no alcanza. La IA (sección 5) acertó 45 de 49 preguntas y 10 de 12 nuevas; no calcula, elige consultas y " +
-  "se verifican sus cifras. Uso de IA declarado en DECLARACION_IA.md.");
+nota(s, 5);
 
-(async () => {
-  await pres.writeFile({ fileName: SALIDA });
+return pres;
+}
+
+async function guardar(pres, salida) {
+  await pres.writeFile({ fileName: salida });
   if (APLICAR_TEMA) {
     const { applyTheme } = require(APLICAR_TEMA);
-    await applyTheme(SALIDA, THEME);
+    await applyTheme(salida, THEME);
   }
-  console.log("Presentación guardada en " + SALIDA);
+  console.log("Presentación guardada en " + salida);
+}
+
+(async () => {
+  await guardar(construir(null), SALIDA);
+  if (fs.existsSync(ARCHIVO_NOTAS)) {
+    await guardar(construir(JSON.parse(fs.readFileSync(ARCHIVO_NOTAS, "utf-8"))), SALIDA_NOTAS);
+  }
 })();

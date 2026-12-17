@@ -29,8 +29,8 @@ python panel/servidor.py
    causas y asignacion) y luego `python herramientas/ver_tablas.py` para la principal (columnas, filas de ejemplo y
    totales por año); `--tabla <nombre>` para otra y `--todas` para todas. Unos 3 s, sin internet. Los archivos en sí: consola de MinIO,
    http://127.0.0.1:9101, bucket `lago-urgencias`.
-9. Dejar abierto `informe/informe_proyecto.pdf` como respaldo, y `docs/presentacion_final.pptx` (6 diapositivas con notas
-   del orador): la 1 para abrir, la 6 para cerrar, y las demás si algo falla en vivo.
+9. Dejar abierto `informe/informe_proyecto.pdf` como respaldo, y `docs/presentacion_final.pptx` (6 diapositivas): la 1
+   para abrir, la 6 para cerrar, y las demás si algo falla en vivo.
 
 No cerrar la tapa ni suspender: Docker se cierra y hay que empezar de nuevo.
 
