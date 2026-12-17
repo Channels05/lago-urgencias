@@ -1,0 +1,16 @@
+  [+1.5 s] VM nodo2 congelada (monitor QEMU: stop)
+$ coordinator.py --workers nodo1=10.0.2.2:9001 nodo2=10.0.2.2:9002 --consulta serie_semanal --timeout 2.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta falla_congelado --filtro categoria=Respiratoria
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 2]
+  t-0031 maule_2025.csv.gz en nodo2 (intento 1): worker_caido -> sin respuesta en 2.0 s (timeout)
+  workers caídos: nodo2
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 1 | t_total 3.320 s
+  (tiempo visto desde el anfitrión, con SSH: 3.57 s)
+  comparación con Pandas: IDÉNTICO (2444 filas) -> cluster_falla_congelado_20261124_204446.csv
+  VM nodo2 reanudada (monitor QEMU: cont)
+  últimas líneas del log de nodo2 (lo que hizo al despertar):
+    20:44:43 [nodo2] t-0025 los-rios_2025.csv.gz: 10208 filas en 0.086 s
+    20:44:43 [nodo2] t-0027 magallanes_2024.csv.gz: 7293 filas en 0.059 s
+    20:44:43 [nodo2] t-0028 magallanes_2025.csv.gz: 7318 filas en 0.065 s
+    20:44:47 [nodo2] t-0031 maule_2025.csv.gz: 11039 filas en 3.874 s
+  workers reiniciados
+Evidencia: evidencias\cluster_falla_congelado_20261124_2044.log

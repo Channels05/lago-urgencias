@@ -1,0 +1,296 @@
+anio,id_causa,causa,filas_originales
+2018,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,166256
+2018,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,166256
+2018,3,Bronquitis/bronquiolitis aguda (J20-J21),166256
+2018,4,Influenza (J09-J11),166256
+2018,5,Neumonía (J12-J18),166256
+2018,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",166256
+2018,7,CAUSAS SISTEMA RESPIRATORIO,166258
+2018,8,- LAS DEMÁS CAUSAS,166258
+2018,10,IRA Alta (J00-J06),166256
+2018,11,Crisis obstructiva bronquial (J40-J46),166256
+2018,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,166256
+2018,13,Infarto agudo miocardio,166256
+2018,14,Accidente vascular encefálico,166256
+2018,15,Crisis hipertensiva,166256
+2018,16,Arritmia grave,166256
+2018,17,Otras causas circulatorias,166257
+2018,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,166257
+2018,19,Accidentes del tránsito,166257
+2018,20,Otras causas externas,166257
+2018,21,TOTAL DEMÁS CAUSAS,166257
+2018,22,- CAUSAS SISTEMA CIRCULATORIO,166258
+2018,23,- TRAUMATISMOS Y ENVENENAMIENTOS,166258
+2018,24,CIRUGÍAS DE URGENCIA,166258
+2018,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,166257
+2018,27,Pacientes en espera de hospitalización,166259
+2018,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,166259
+2018,29,DIARREA AGUDA (A00-A09),166257
+2019,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,168551
+2019,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,168551
+2019,3,Bronquitis/bronquiolitis aguda (J20-J21),168551
+2019,4,Influenza (J09-J11),168551
+2019,5,Neumonía (J12-J18),168551
+2019,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",168551
+2019,7,CAUSAS SISTEMA RESPIRATORIO,168551
+2019,8,- LAS DEMÁS CAUSAS,168551
+2019,10,IRA Alta (J00-J06),168551
+2019,11,Crisis obstructiva bronquial (J40-J46),168551
+2019,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,168551
+2019,13,Infarto agudo miocardio,168551
+2019,14,Accidente vascular encefálico,168551
+2019,15,Crisis hipertensiva,168551
+2019,16,Arritmia grave,168551
+2019,17,Otras causas circulatorias,168551
+2019,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,168551
+2019,19,Accidentes del tránsito,168551
+2019,20,Otras causas externas,168551
+2019,21,TOTAL DEMÁS CAUSAS,168551
+2019,22,- CAUSAS SISTEMA CIRCULATORIO,168551
+2019,23,- TRAUMATISMOS Y ENVENENAMIENTOS,168551
+2019,24,CIRUGÍAS DE URGENCIA,168551
+2019,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,168551
+2019,27,Pacientes en espera de hospitalización,168551
+2019,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,168551
+2019,29,DIARREA AGUDA (A00-A09),168551
+2020,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,194541
+2020,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,194541
+2020,3,Bronquitis/bronquiolitis aguda (J20-J21),194541
+2020,4,Influenza (J09-J11),194541
+2020,5,Neumonía (J12-J18),194541
+2020,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",194541
+2020,7,CAUSAS SISTEMA RESPIRATORIO,194541
+2020,8,- LAS DEMÁS CAUSAS,194541
+2020,10,IRA Alta (J00-J06),194541
+2020,11,Crisis obstructiva bronquial (J40-J46),194541
+2020,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,194541
+2020,13,Infarto agudo miocardio,194541
+2020,14,Accidente vascular encefálico,194541
+2020,15,Crisis hipertensiva,194541
+2020,16,Arritmia grave,194541
+2020,17,Otras causas circulatorias,194541
+2020,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,194541
+2020,19,Accidentes del tránsito,194541
+2020,20,Otras causas externas,194541
+2020,21,TOTAL DEMÁS CAUSAS,194541
+2020,22,- CAUSAS SISTEMA CIRCULATORIO,194541
+2020,23,- TRAUMATISMOS Y ENVENENAMIENTOS,194541
+2020,24,CIRUGÍAS DE URGENCIA,194541
+2020,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,194541
+2020,27,Pacientes en espera de hospitalización,194541
+2020,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,194541
+2020,29,DIARREA AGUDA (A00-A09),194541
+2020,30,COVID 19 Confirmado (U07.1),184340
+2020,31,COVID 19 Sospechoso (U07.2),184319
+2020,32,- COVID 19 CONFIRMADO (U07.1),184319
+2020,33,- COVID 19 SOSPECHOSO (U07.2),173300
+2020,34,TOTAL DEMANDA,168537
+2020,35,Lesiones autoinfligidas intencionalmente (X60-X84),37403
+2020,36,TOTAL CAUSAS DE TRASTORNOS MENTALES (F00-F99),37403
+2020,37,Ideación Suicida (R45.8),37403
+2020,38,Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19),37403
+2020,39,Trastornos del Humor (Afectivos) (F30-F39),37403
+2020,40,"Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48) Incluído el trastorno de pánico (F41.0)",37403
+2020,41,Otros trastornos mentales no contenidos en las categorías anteriores,37403
+2020,42,- CAUSAS POR TRASTORNOS MENTALES (F00-F99),37403
+2021,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,220406
+2021,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,220406
+2021,3,Bronquitis/bronquiolitis aguda (J20-J21),220406
+2021,4,Influenza (J09-J11),220406
+2021,5,Neumonía (J12-J18),220406
+2021,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",220406
+2021,7,CAUSAS SISTEMA RESPIRATORIO,220406
+2021,8,- LAS DEMÁS CAUSAS,220406
+2021,10,IRA Alta (J00-J06),220406
+2021,11,Crisis obstructiva bronquial (J40-J46),220406
+2021,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,220406
+2021,13,Infarto agudo miocardio,220406
+2021,14,Accidente vascular encefálico,220406
+2021,15,Crisis hipertensiva,220406
+2021,16,Arritmia grave,220406
+2021,17,Otras causas circulatorias,220406
+2021,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,220406
+2021,19,Accidentes del tránsito,220406
+2021,20,Otras causas externas,220406
+2021,21,TOTAL DEMÁS CAUSAS,220406
+2021,22,- CAUSAS SISTEMA CIRCULATORIO,220406
+2021,23,- TRAUMATISMOS Y ENVENENAMIENTOS,220406
+2021,24,CIRUGÍAS DE URGENCIA,220406
+2021,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,220406
+2021,27,Pacientes en espera de hospitalización,220406
+2021,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,220406
+2021,29,DIARREA AGUDA (A00-A09),220406
+2021,30,"Covid-19, Virus identificado U07.1",220406
+2021,31,"Covid-19, Virus no identificado U07.2",220406
+2021,32,"- COVID-19, VIRUS IDENTIFICADO U07.1",220406
+2021,33,"- COVID-19, VIRUS NO IDENTIFICADO U07.2",220406
+2021,34,TOTAL DEMANDA,220406
+2021,35,Lesiones autoinfligidas intencionalmente (X60-X84),220406
+2021,36,TOTAL CAUSAS DE TRASTORNOS MENTALES (F00-F99),220406
+2021,37,Ideación Suicida (R45.8),220406
+2021,38,Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19),220406
+2021,39,Trastornos del Humor (Afectivos) (F30-F39),220406
+2021,40,"Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48) Incluído el trastorno de pánico (F41.0)",220406
+2021,41,Otros trastornos mentales no contenidos en las categorías anteriores,220406
+2021,42,- CAUSAS POR TRASTORNOS MENTALES (F00-F99),220406
+2022,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,223158
+2022,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,223158
+2022,3,Bronquitis/bronquiolitis aguda (J20-J21),223158
+2022,4,Influenza (J09-J11),223158
+2022,5,Neumonía (J12-J18),223158
+2022,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",223158
+2022,7,CAUSAS SISTEMA RESPIRATORIO,223158
+2022,8,- LAS DEMÁS CAUSAS,223158
+2022,10,IRA Alta (J00-J06),223158
+2022,11,Crisis obstructiva bronquial (J40-J46),223158
+2022,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,223158
+2022,13,Infarto agudo miocardio,223158
+2022,14,Accidente vascular encefálico,223158
+2022,15,Crisis hipertensiva,223158
+2022,16,Arritmia grave,223158
+2022,17,Otras causas circulatorias,223158
+2022,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,223158
+2022,19,Accidentes del tránsito,223158
+2022,20,Otras causas externas,223158
+2022,21,TOTAL DEMÁS CAUSAS,223158
+2022,22,- CAUSAS SISTEMA CIRCULATORIO,223158
+2022,23,- TRAUMATISMOS Y ENVENENAMIENTOS,223158
+2022,24,CIRUGÍAS DE URGENCIA,223158
+2022,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,223158
+2022,27,Pacientes en espera de hospitalización,223158
+2022,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,223158
+2022,29,DIARREA AGUDA (A00-A09),223158
+2022,30,"Covid-19, Virus identificado U07.1",223157
+2022,31,"Covid-19, Virus no identificado U07.2",223157
+2022,32,"- COVID-19, VIRUS IDENTIFICADO U07.1",223157
+2022,33,"- COVID-19, VIRUS NO IDENTIFICADO U07.2",223157
+2022,34,TOTAL DEMANDA,223157
+2022,35,Lesiones autoinfligidas intencionalmente (X60-X84),223157
+2022,36,TOTAL CAUSAS DE TRASTORNOS MENTALES (F00-F99),223157
+2022,37,Ideación Suicida (R45.8),223157
+2022,38,Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19),223157
+2022,39,Trastornos del Humor (Afectivos) (F30-F39),223157
+2022,40,"Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48) Incluído el trastorno de pánico (F41.0)",223157
+2022,41,Otros trastornos mentales no contenidos en las categorías anteriores,223157
+2022,42,- CAUSAS POR TRASTORNOS MENTALES (F00-F99),223157
+2023,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,222477
+2023,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,222477
+2023,3,Bronquitis/bronquiolitis aguda (J20-J21),222477
+2023,4,Influenza (J09-J11),222477
+2023,5,Neumonía (J12-J18),222477
+2023,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",222477
+2023,7,CAUSAS SISTEMA RESPIRATORIO,222477
+2023,8,- LAS DEMÁS CAUSAS,222477
+2023,10,IRA Alta (J00-J06),222477
+2023,11,Crisis obstructiva bronquial (J40-J46),222477
+2023,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,222477
+2023,13,Infarto agudo miocardio,222477
+2023,14,Accidente vascular encefálico,222477
+2023,15,Crisis hipertensiva,222477
+2023,16,Arritmia grave,222477
+2023,17,Otras causas circulatorias,222477
+2023,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,222477
+2023,19,Accidentes del tránsito,222477
+2023,20,Otras causas externas,222477
+2023,21,TOTAL DEMÁS CAUSAS,222477
+2023,22,- CAUSAS SISTEMA CIRCULATORIO,222477
+2023,23,- TRAUMATISMOS Y ENVENENAMIENTOS,222477
+2023,24,CIRUGÍAS DE URGENCIA,222477
+2023,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,222477
+2023,27,Pacientes en espera de hospitalización,222477
+2023,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,222477
+2023,29,DIARREA AGUDA (A00-A09),222477
+2023,30,"Covid-19, Virus identificado U07.1",222477
+2023,31,"Covid-19, Virus no identificado U07.2",222477
+2023,32,"- COVID-19, VIRUS IDENTIFICADO U07.1",222477
+2023,33,"- COVID-19, VIRUS NO IDENTIFICADO U07.2",222477
+2023,34,TOTAL DEMANDA,222477
+2023,35,Lesiones autoinfligidas intencionalmente (X60-X84),222477
+2023,36,TOTAL CAUSAS DE TRASTORNOS MENTALES (F00-F99),222477
+2023,37,Ideación Suicida (R45.8),222477
+2023,38,Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19),222477
+2023,39,Trastornos del Humor (Afectivos) (F30-F39),222477
+2023,40,"Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48) Incluído el trastorno de pánico (F41.0)",222477
+2023,41,Otros trastornos mentales no contenidos en las categorías anteriores,222477
+2023,42,- CAUSAS POR TRASTORNOS MENTALES (F00-F99),222477
+2024,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,224330
+2024,2,TOTAL CAUSAS SISTEMA RESPIRATORIO,224330
+2024,3,Bronquitis/bronquiolitis aguda (J20-J21),224330
+2024,4,Influenza (J09-J11),224330
+2024,5,Neumonía (J12-J18),224330
+2024,6,"Otra causa respiratoria (J22, J30-J39, J47, J60-J98)",224330
+2024,7,CAUSAS SISTEMA RESPIRATORIO,224331
+2024,8,- LAS DEMÁS CAUSAS,224332
+2024,10,IRA Alta (J00-J06),224330
+2024,11,Crisis obstructiva bronquial (J40-J46),224330
+2024,12,TOTAL CAUSAS SISTEMA CIRCULATORIO,224330
+2024,13,Infarto agudo miocardio,224330
+2024,14,Accidente vascular encefálico,224330
+2024,15,Crisis hipertensiva,224330
+2024,16,Arritmia grave,224330
+2024,17,Otras causas circulatorias,224330
+2024,18,TOTAL TRAUMATISMOS Y ENVENENAMIENTO,224330
+2024,19,Accidentes del tránsito,224330
+2024,20,Otras causas externas,224331
+2024,21,TOTAL DEMÁS CAUSAS,224331
+2024,22,- CAUSAS SISTEMA CIRCULATORIO,224332
+2024,23,- TRAUMATISMOS Y ENVENENAMIENTOS,224332
+2024,24,CIRUGÍAS DE URGENCIA,224332
+2024,25,SECCIÓN 2. TOTAL DE HOSPITALIZACIONES,224331
+2024,27,Pacientes en espera de hospitalización,224332
+2024,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,224332
+2024,29,DIARREA AGUDA (A00-A09),224331
+2024,30,"Covid-19, Virus identificado U07.1",224330
+2024,31,"Covid-19, Virus no identificado U07.2",224330
+2024,32,"- COVID-19, VIRUS IDENTIFICADO U07.1",224332
+2024,33,"- COVID-19, VIRUS NO IDENTIFICADO U07.2",224331
+2024,34,TOTAL DEMANDA,224330
+2024,35,Lesiones autoinfligidas intencionalmente (X60-X84),224331
+2024,36,TOTAL CAUSAS DE TRASTORNOS MENTALES (F00-F99),224331
+2024,37,Ideación Suicida (R45.8),224331
+2024,38,Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19),224331
+2024,39,Trastornos del Humor (Afectivos) (F30-F39),224331
+2024,40,"Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48) Incluído el trastorno de pánico (F41.0)",224331
+2024,41,Otros trastornos mentales no contenidos en las categorías anteriores,224331
+2024,42,- CAUSAS POR TRASTORNOS MENTALES (F00-F99),224332
+2025,1,SECCIÓN 1. TOTAL ATENCIONES DE URGENCIA,227738
+2025,2,TOTAL CAUSA SISTEMA RESPIRATORIO (J00-J98),227738
+2025,3,Bronquitis/bronquiolitis aguda (J20-J21),227738
+2025,4,Influenza (J09-J11),227738
+2025,5,Neumonía (J12-J18),227738
+2025,6,"Otra causa respiratoria no contenidas en las categorías anteriores (J22, J30-J39, J47, J60-J98)",227738
+2025,7,- Causas sistema respiratorio (J00-J98),227738
+2025,8,- Por otras causas no contenidas en las causas anteriores,227738
+2025,10,IRA Alta (J00-J06),227738
+2025,11,Crisis obstructiva bronquial (J40-J46),227738
+2025,12,TOTAL ATENCIONES POR CAUSA SISTEMA CIRCULATORIO (I00-I99),227738
+2025,13,Infarto agudo miocardio (I21-I22),227738
+2025,14,"Accidente vascular encefálico (I60-I66, I67.8-I67.9, I69)",227738
+2025,15,Crisis hipertensiva (I10.X),227738
+2025,16,"Arritmia grave (I44-I46.0, I46.9-I49)",227738
+2025,17,"Otras causas circulatorias no contenidas en las categorías anteriores (I00-I09, I11-I15, I20, I23-I28, I30-I42, I50-I52, I67.0-I67.7 e I70-I99)",227738
+2025,18,TOTAL ATENCIONES POR TRAUMATISMOS Y ENVENAMIENTOS (S00-T98),227738
+2025,19,Lesiones por Accidentes del tránsito (Causa Externa V01-V89),227738
+2025,20,"Lesiones por otras causas externas no contenidas en las categorías anteriores (Causa Externa V90-W99, X20-X59, X85-Y98)",227738
+2025,21,TOTAL ATENCIONES POR OTRAS CAUSAS (No contenidas en las causas anteriores),227738
+2025,22,- Causas sistema circulatorio (I00-I99),227738
+2025,23,- Causas por traumatismos y envenenamientos (S00-T98),227738
+2025,24,CIRUGÍAS DE URGENCIA,227738
+2025,25,SECCIÓN 2. TOTAL HOSPITALIZACIONES POR GRUPO DE CAUSA,227738
+2025,27,Pacientes en espera de hospitalización,227738
+2025,28,Pacientes en espera de hospitalización que esperan menos de 12 horas para ser trasladados a cama hospitalaria,227738
+2025,29,TOTAL ATENCIONES POR DIARREA AGUDA (A00-A09),227738
+2025,30,"TOTAL ATENCIONES POR COVID-19, Virus Identificado U07.1",227738
+2025,31,TOTAL ATENCIONES POR COVID-19 Virus no Identificado U07.2,227738
+2025,32,"- Por covid-19, virus identificado U07.1",227738
+2025,33,"- Por covid-19, virus no identificado U07.2",227738
+2025,34,TOTAL DEMANDA,227738
+2025,35,Lesiones Autoinflingidas Intencionalmente (Causa Externa X60-X84),227738
+2025,36,TOTAL ATENCIONES POR CAUSA DE TRASTORNOS MENTALES (F00-F99),227738
+2025,37,Ideación suicida (R45.8),227738
+2025,38,Trastornos mentales y del comportamiento debidos al uso de sustancias psicoactivas (F10-F19),227738
+2025,39,Trastornos del Humor (Afectivos) (F30-F39),227738
+2025,40,"Trastornos neuróticos, trastornos relacionados con el estrés y trastornos somatomorfos (F40-F48)",227738
+2025,41,Otros trastornos mentales no contenidos en las categorías anteriores,227738
+2025,42,- Causa por trastornos mentales (F00-F99),227738
+2025,43,"Lesiones por Quemaduras, exposición al humo, fuego, llamas, contacto con calor y sustancias calientes (Causa Externa X00-X19)",18349

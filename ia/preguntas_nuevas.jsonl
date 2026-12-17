@@ -1,0 +1,12 @@
+{"id": 101, "pregunta": "¿Cuántas consultas respiratorias hubo en Rancagua en 2023?", "esperado": {"consulta": "total", "indicador": "atenciones_respiratorias", "region": "O'Higgins", "anio_desde": 2023, "anio_hasta": 2023}}
+{"id": 102, "pregunta": "Hospitalizaciones totales desde urgencia en La Serena durante 2021", "esperado": {"consulta": "total", "indicador": "hospitalizaciones_total", "region": "Coquimbo", "anio_desde": 2021, "anio_hasta": 2021}}
+{"id": 103, "pregunta": "¿Cuántas atenciones por neumonía hubo en Copiapó entre 2022 y 2024?", "esperado": {"consulta": "total", "indicador": "neumonia", "region": "Atacama", "anio_desde": 2022, "anio_hasta": 2024}}
+{"id": 104, "pregunta": "¿Cuáles fueron las 2 regiones con menos consultas respiratorias en 2020?", "esperado": {"consulta": "ranking_regiones", "indicador": "atenciones_respiratorias", "anio_desde": 2020, "anio_hasta": 2020, "n": 2, "orden": "menos"}}
+{"id": 105, "pregunta": "¿Qué regiones tuvieron más atenciones por influenza en 2023?", "esperado": {"consulta": "ranking_regiones", "indicador": "influenza", "anio_desde": 2023, "anio_hasta": 2023, "n": 5, "orden": "mas"}}
+{"id": 106, "pregunta": "¿Qué semana de 2023 tuvo más consultas respiratorias en el Maule?", "esperado": {"consulta": "peak_semanal", "indicador": "atenciones_respiratorias", "region": "Maule", "anio_desde": 2023}}
+{"id": 107, "pregunta": "¿Cuántas hospitalizaciones respiratorias hubo por cada 100 consultas respiratorias en Coyhaique en 2019?", "esperado": {"consulta": "razon_hospitalizacion", "region": "Aysén", "anio_desde": 2019, "anio_hasta": 2019}}
+{"id": 108, "pregunta": "¿Cuántas urgencias hubo en Bolivia el 2022?", "esperado": {"consulta": "fuera_de_alcance"}}
+{"id": 109, "pregunta": "Dame las atenciones respiratorias de Arica en 2030", "esperado": {"consulta": "fuera_de_alcance"}}
+{"id": 110, "pregunta": "¿Cuál es el teléfono de la urgencia del Hospital de Rancagua?", "esperado": {"consulta": "fuera_de_alcance"}}
+{"id": 111, "pregunta": "¿Cuántas personas se hospitalizaron desde urgencia en Antofagasta en 2022?", "esperado": {"consulta": "total", "indicador": "hospitalizaciones_total", "region": "Antofagasta", "anio_desde": 2022, "anio_hasta": 2022}}
+{"id": 112, "pregunta": "¿Cómo cambiaron las atenciones de urgencia en Tarapacá entre 2019 y 2023?", "esperado": {"consulta": "comparar_anios", "indicador": "atenciones_total", "region": "Tarapacá", "anio_desde": 2019, "anio_hasta": 2023}}

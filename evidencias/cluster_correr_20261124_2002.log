@@ -1,0 +1,6 @@
+$ coordinator.py --escenario local --datos /home/alumno/particiones --consulta serie_semanal --timeout 5.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta e2_region-anio_local --filtro categoria=Respiratoria
+[local | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 1]
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 0 | t_total 9.093 s
+  (tiempo visto desde el anfitrión, con SSH: 9.61 s)
+  comparación con Pandas: IDÉNTICO (2444 filas) -> cluster_e2_region-anio_local_20261124_200304.csv
+Evidencia: evidencias\cluster_correr_20261124_2002.log

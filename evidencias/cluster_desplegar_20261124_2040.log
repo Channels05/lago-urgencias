@@ -1,0 +1,5 @@
+Esquema region-semana: 2444 particiones, 449,806 filas (verificadas en el anfitrión)
+  nodo0: 2444 particiones verificadas (20.2 s)
+  nodo1: 2444 particiones verificadas (19.3 s)
+  nodo2: 2444 particiones verificadas (16.3 s)
+  workers iniciados en nodo1 y nodo2 (puerto 9000)

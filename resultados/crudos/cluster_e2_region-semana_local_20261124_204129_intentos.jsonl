@@ -1,0 +1,1 @@
+{"fecha": "2026-11-24T20:41:28", "etiqueta": "e2_region-semana_local", "escenario": "local", "consulta": "serie_semanal", "filtro": {"categoria": "Respiratoria"}, "esquema": "region-semana", "timeout": 5.0, "estado": "completo", "p": 1, "tareas": 2444, "reintentos": 0, "descartadas": 0, "workers_caidos": [], "t_total": 3.07770140599996, "intentos": []}

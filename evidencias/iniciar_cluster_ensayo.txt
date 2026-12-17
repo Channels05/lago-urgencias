@@ -1,0 +1,10 @@
+﻿nodo0  PID 13468  RAM 256 MB  vCPU 1  accel whpx  SSH 127.0.0.1:2220
+nodo1  PID 6744   RAM 256 MB  vCPU 1  accel whpx  SSH 127.0.0.1:2221  TCP 127.0.0.1:9001
+nodo2  PID 7860   RAM 256 MB  vCPU 1  accel whpx  SSH 127.0.0.1:2222  TCP 127.0.0.1:9002
+
+Esperando que sshd responda en los tres nodos...
+nodo0: sshd responde (SSH-2.0-OpenSSH_10.3)
+nodo1: sshd responde (SSH-2.0-OpenSSH_10.3)
+nodo2: sshd responde (SSH-2.0-OpenSSH_10.3)
+
+Conexión: ssh -i C:\Users\Felipe\Desktop\TRABAJO-2-INFRAESTRUCTURA\guia-2\experimentos\D_cluster_qemu\vm\ssh\id_ed25519 -p 2220 alumno@127.0.0.1   (2221 nodo1, 2222 nodo2)

@@ -1,0 +1,10 @@
+  [+1.5 s] worker de nodo2 detenido con pkill -9
+$ coordinator.py --workers nodo1=10.0.2.2:9001 nodo2=10.0.2.2:9002 --consulta serie_semanal --timeout 5.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta falla_detenido --filtro categoria=Respiratoria
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 2]
+  t-0037 o-higgins_2025.csv.gz en nodo2 (intento 1): worker_caido -> la conexión se cerró sin respuesta completa
+  workers caídos: nodo2
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 1 | t_total 2.066 s
+  (tiempo visto desde el anfitrión, con SSH: 2.33 s)
+  comparación con Pandas: IDÉNTICO (2444 filas) -> cluster_falla_detenido_20261124_204336.csv
+  workers reiniciados
+Evidencia: evidencias\cluster_falla_detenido_20261124_2043.log

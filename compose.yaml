@@ -1,0 +1,62 @@
+# Proyecto final: almacenamiento del lago (MinIO). Credenciales en .env (no se sube; ver env.example).
+# Puertos distintos a los de la Actividad 3 (9000/9001) para que ambos puedan convivir.
+# Las VM de QEMU (red user-mode) llegan a este MinIO por 10.0.2.2:9100, que QEMU traduce al 127.0.0.1 del anfitrión.
+name: lago-urgencias
+
+services:
+  minio:
+    # Misma imagen que la Actividad 3: MinIO dejó de publicar imágenes comunitarias; Bitnami archivado, solo uso local.
+    image: bitnamilegacy/minio:2025.4.22
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    ports:
+      - "127.0.0.1:9100:9000"   # API S3
+      - "127.0.0.1:9101:9001"   # consola web
+    volumes:
+      - lago-datos:/bitnami/minio/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:9000/minio/health/live"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  ollama:
+    # IA local del asistente (ia/asistente.py). Solo CPU. Versión fija, no `latest`.
+    # Publicado solo en loopback y en 11435, para no chocar con un Ollama instalado en el anfitrión.
+    image: ollama/ollama:0.40.21
+    environment:
+      OLLAMA_KEEP_ALIVE: "-1"         # deja el modelo cargado mientras corra el contenedor (el panel lo precalienta)
+      OLLAMA_NUM_PARALLEL: 1
+      OLLAMA_CONTEXT_LENGTH: 4096
+    ports:
+      - "127.0.0.1:11435:11434"
+    volumes:
+      - ollama-modelos:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  spark:
+    # Comparación del experimento E3 (no queda corriendo): docker compose --profile job run --rm spark ...
+    build:
+      context: .
+      dockerfile: spark/Dockerfile
+    image: lago-urgencias-spark:3.5.3
+    profiles: ["job"]
+    environment:
+      S3_ENDPOINT: http://minio:9000
+      S3_ACCESS_KEY: ${MINIO_ROOT_USER}
+      S3_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - ./experimentos/E3_motores:/opt/e3
+    depends_on:
+      minio: {condition: service_healthy}
+
+volumes:
+  lago-datos:
+  ollama-modelos:
+    # Nombre fijo: la Actividad 4 puede montar el mismo volumen y no descargar el modelo otra vez.
+    name: ollama-modelos

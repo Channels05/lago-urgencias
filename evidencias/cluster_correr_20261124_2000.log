@@ -1,0 +1,6 @@
+$ coordinator.py --workers nodo1=10.0.2.2:9001 nodo2=10.0.2.2:9002 --consulta serie_semanal --timeout 5.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta e2_region_distribuido --filtro categoria=Respiratoria
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 17 tareas | p = 2]
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 0 | t_total 1.513 s
+  (tiempo visto desde el anfitrión, con SSH: 1.74 s)
+  comparación con Pandas: IDÉNTICO (2444 filas) -> cluster_e2_region_distribuido_20261124_200050.csv
+Evidencia: evidencias\cluster_correr_20261124_2000.log

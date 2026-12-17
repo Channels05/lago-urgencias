@@ -1,0 +1,27 @@
+E4 fallas | 5 repeticiones | 2026-11-24 20:43
+  rep 1 sin_falla     completo   t_total   1.80 s | reintentos  0 | idéntico | código 0
+  rep 1 detenido      completo   t_total   2.07 s | reintentos  1 | idéntico | código 0
+  rep 1 congelado     completo   t_total   6.32 s | reintentos  1 | idéntico | código 0
+  rep 1 congelado_t2  completo   t_total   3.29 s | reintentos  1 | idéntico | código 0
+  rep 1 corrupta      completo   t_total   3.37 s | reintentos 48 | idéntico | código 0
+  rep 2 sin_falla     completo   t_total   1.60 s | reintentos  0 | idéntico | código 0
+  rep 2 detenido      completo   t_total   2.39 s | reintentos  1 | idéntico | código 0
+  rep 2 congelado     completo   t_total   6.35 s | reintentos  1 | idéntico | código 0
+  rep 2 congelado_t2  completo   t_total   3.32 s | reintentos  1 | idéntico | código 0
+  rep 2 corrupta      completo   t_total   3.81 s | reintentos 48 | idéntico | código 0
+  rep 3 sin_falla     completo   t_total   1.89 s | reintentos  0 | idéntico | código 0
+  rep 3 detenido      completo   t_total   2.47 s | reintentos  1 | idéntico | código 0
+  rep 3 congelado     completo   t_total   6.25 s | reintentos  1 | idéntico | código 0
+  rep 3 congelado_t2  completo   t_total   3.42 s | reintentos  1 | idéntico | código 0
+  rep 3 corrupta      completo   t_total   6.21 s | reintentos 48 | idéntico | código 0
+  rep 4 sin_falla     completo   t_total   3.57 s | reintentos  0 | idéntico | código 0
+  rep 4 detenido      completo   t_total   4.91 s | reintentos  1 | idéntico | código 0
+  rep 4 congelado     completo   t_total   6.20 s | reintentos  1 | idéntico | código 0
+  rep 4 congelado_t2  completo   t_total   3.67 s | reintentos  1 | idéntico | código 0
+  rep 4 corrupta      completo   t_total   4.74 s | reintentos 48 | idéntico | código 0
+  rep 5 sin_falla     completo   t_total   2.39 s | reintentos  0 | idéntico | código 0
+  rep 5 detenido      completo   t_total   2.60 s | reintentos  1 | idéntico | código 0
+  rep 5 congelado     completo   t_total   6.25 s | reintentos  1 | idéntico | código 0
+  rep 5 congelado_t2  completo   t_total   3.29 s | reintentos  1 | idéntico | código 0
+  rep 5 corrupta      completo   t_total   3.49 s | reintentos 48 | idéntico | código 0
+Resultados: resultados\E4_fallas.jsonl | evidencia: evidencias\E4_20261124_2043.log

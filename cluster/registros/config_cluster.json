@@ -1,0 +1,7 @@
+﻿{
+    "fecha":  "2026-12-17T09:14:47",
+    "ram_mb":  256,
+    "vcpu":  1,
+    "acelerador":  "whpx",
+    "qemu":  "QEMU emulator version 11.0.0 (v11.0.0-12122-ga4bb4b10c9)"
+}

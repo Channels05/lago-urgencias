@@ -1,0 +1,6 @@
+$ coordinator.py --workers nodo1=10.0.2.2:9001 nodo2=10.0.2.2:9002 --consulta serie_semanal --timeout 60.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta e3_p2_r5 --filtro id_causa=2
+[distribuido | serie_semanal {'id_causa': '2'} | 128 tareas | p = 2]
+  COMPLETO: 6704 filas de resultado, suma 33,622,302 | reintentos 0 | t_total 153.844 s
+  (tiempo visto desde el anfitrión, con SSH: 154.06 s)
+  comparación con DuckDB sobre Parquet: IDÉNTICO (6704 filas) -> cluster_e3_p2_r5_20261214_174224.csv
+Evidencia: evidencias\cluster_correr_minio_20261214_1739.log

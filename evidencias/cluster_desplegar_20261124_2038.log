@@ -1,0 +1,5 @@
+Esquema region-anio: 49 particiones, 449,806 filas (verificadas en el anfitrión)
+  nodo0: 49 particiones verificadas (4.0 s)
+  nodo1: 49 particiones verificadas (3.8 s)
+  nodo2: 49 particiones verificadas (2.9 s)
+  workers iniciados en nodo1 y nodo2 (puerto 9000)

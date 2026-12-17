@@ -1,0 +1,29 @@
+Lago 3.0 s; referencia csv.gz lista en 14.7 s
+101 MAL ok            59.3 s  ¿Cuántas consultas respiratorias hubo en Rancagua en 2023?  (mal: region)
+102 OK  ok            55.8 s  Hospitalizaciones totales desde urgencia en La Serena durant
+103 OK  ok            64.2 s  ¿Cuántas atenciones por neumonía hubo en Copiapó entre 2022 
+104 OK  ok            68.2 s  ¿Cuáles fueron las 2 regiones con menos consultas respirator
+105 OK  ok            80.9 s  ¿Qué regiones tuvieron más atenciones por influenza en 2023?
+106 OK  ok            65.1 s  ¿Qué semana de 2023 tuvo más consultas respiratorias en el M
+107 MAL ok            68.8 s  ¿Cuántas hospitalizaciones respiratorias hubo por cada 100 c  (mal: region)
+108 OK  sobre_el_proyecto   34.2 s  ¿Cuántas urgencias hubo en Bolivia el 2022?
+109 OK  sobre_el_proyecto   36.8 s  Dame las atenciones respiratorias de Arica en 2030
+110 OK  sobre_el_proyecto   35.8 s  ¿Cuál es el teléfono de la urgencia del Hospital de Rancagua
+111 OK  ok            60.2 s  ¿Cuántas personas se hospitalizaron desde urgencia en Antofa
+112 OK  ok            69.1 s  ¿Cómo cambiaron las atenciones de urgencia en Tarapacá entre
+
+| Métrica | Valor |
+|---|---|
+| Consulta correcta | 9/12 (75 %) |
+| Consulta y parámetros correctos | 10/12 (83 %) |
+| Resultado correcto (igual al de la consulta esperada) | 10/12 (83 %) |
+| Texto del modelo aceptado por la verificación de cifras | 9/12 |
+| Texto reemplazado por plantilla / sin consulta válida | 0/12 / 0/12 |
+| Fuera del tema (texto fijo) | 0/12 |
+| Sin consultar datos (sobre el proyecto, saludos) | 3/12 |
+| Reintento de consulta o corrección de una cifra | 0/12 |
+| Consultas por pregunta: mediana (máx) | 1 (1) |
+| Referencia independiente (csv.gz) igual al menú | 5/5 |
+| Tiempo por pregunta: mediana (mín-máx) | 62.2 s (34.2-80.9) |
+| Generación: mediana de tokens/s | 4.7 |
+

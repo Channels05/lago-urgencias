@@ -1,0 +1,20 @@
+E1 formato | 5 repeticiones | 2026-11-24 20:34
+  csv               46.40 MB
+  csv.gz             2.23 MB
+  parquet-snappy     1.20 MB
+  parquet-zstd       0.96 MB
+  anfitrión csv             stdlib  mediana 2.336 s
+  anfitrión csv             pandas  mediana 1.541 s
+  anfitrión csv             duckdb  mediana 0.635 s
+  anfitrión csv.gz          stdlib  mediana 2.525 s
+  anfitrión csv.gz          pandas  mediana 1.500 s
+  anfitrión csv.gz          duckdb  mediana 0.640 s
+  anfitrión parquet-snappy  pandas  mediana 0.257 s
+  anfitrión parquet-snappy  duckdb  mediana 0.015 s
+  anfitrión parquet-zstd    pandas  mediana 0.259 s
+  anfitrión parquet-zstd    duckdb  mediana 0.015 s
+  los 4 formatos y 3 lectores dan el mismo resultado (2444 filas)
+  VM nodo1  csv             stdlib  mediana 2.341 s
+  VM nodo1  csv.gz          stdlib  mediana 2.841 s
+  resultado en la VM: {(2444, 15368732)}
+Resultados: resultados\E1_formato.csv | evidencia: evidencias\E1_20261124_2034.log

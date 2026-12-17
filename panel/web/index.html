@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lago de urgencias · Panel</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="app" id="app">
+
+<!-- ============ BARRA LATERAL ============ -->
+<aside class="lateral">
+  <div class="marca">
+    <div class="logo" aria-hidden="true">LU</div>
+    <div>
+      <h1>Lago de urgencias</h1>
+      <p>Urgencias DEIS · Chile 2018-2025</p>
+    </div>
+  </div>
+
+  <nav class="nav-pasos" aria-label="Secciones">
+    <button data-tab="lago" aria-current="page"><b>1</b><span><strong>El lago</strong><small>Dónde están los datos</small></span></button>
+    <button data-tab="datos"><b>2</b><span><strong>Explorar datos</strong><small>Gráficos por semana y región</small></span></button>
+    <button data-tab="cluster"><b>3</b><span><strong>Clúster</strong><small>Consulta en 3 máquinas virtuales</small></span></button>
+    <button data-tab="comparacion"><b>4</b><span><strong>Comparación</strong><small>Clúster frente a DuckDB y Spark</small></span></button>
+    <button data-tab="ia"><b>5</b><span><strong>Asistente IA</strong><small>Pregúntale al lago en español</small></span></button>
+  </nav>
+
+  <section class="estado" aria-label="Estado del sistema">
+    <h2>Estado del sistema</h2>
+    <ul id="estado-lista"><li class="tenue">Revisando…</li></ul>
+  </section>
+
+  <div class="ajustes">
+    <button class="btn-chico" id="btn-tema" type="button" aria-pressed="false">☾ Tema oscuro</button>
+    <button class="btn-chico" id="btn-grande" type="button" aria-pressed="false">A+ Modo presentación</button>
+  </div>
+</aside>
+
+<main>
+  <!-- ============ 1. LAGO ============ -->
+  <section id="tab-lago" class="tab" aria-labelledby="t-lago">
+    <header class="cab">
+      <p class="paso-num">Paso 1 de 5</p>
+      <h2 id="t-lago">El lago de datos</h2>
+      <p class="intro">Todos los datos viven en <strong>MinIO</strong>, un almacenamiento de objetos. Se guarda el original
+        del DEIS y dos versiones procesadas, cada una con su huella SHA-256 para comprobar que nada cambió.</p>
+    </header>
+
+    <div class="heroe tarjeta">
+      <div>
+        <div class="heroe-valor" id="lago-filas">—</div>
+        <div class="heroe-etiqueta">filas de atenciones de urgencia</div>
+      </div>
+      <div class="tiles tiles-chicas" id="lago-tiles"></div>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Cómo se mueven los datos</h3>
+      <div class="flujo" aria-label="Recorrido de los datos">
+        <div class="paso"><span class="paso-ico" aria-hidden="true">⇩</span><strong>DEIS</strong><span>ZIP anuales publicados</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="paso destacado"><span class="paso-ico" aria-hidden="true">▤</span><strong>MinIO</strong><span>crudo → csv.gz → Parquet</span></div>
+        <div class="flecha" aria-hidden="true">→</div>
+        <div class="paso-grupo">
+          <div class="paso"><strong>Clúster QEMU</strong><span>3 VM con motor propio</span></div>
+          <div class="paso"><strong>DuckDB · Pandas · Spark</strong><span>para comparar</span></div>
+          <div class="paso"><strong>IA local</strong><span>Ollama · qwen3:4b</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <div class="tarjeta-cab">
+        <div>
+          <h3>Las tres zonas del lago</h3>
+          <p class="subtitulo">El largo de cada barra es el espacio que ocupa la zona.</p>
+        </div>
+        <div class="acciones">
+          <button class="btn" data-tarea="verificar">✓ Verificar integridad</button>
+          <a class="btn btn-fantasma" href="http://127.0.0.1:9101" target="_blank" rel="noopener">Abrir consola de MinIO ↗</a>
+        </div>
+      </div>
+      <div id="lago-zonas" class="zonas"><p class="tenue">Leyendo MinIO…</p></div>
+      <div id="lago-verif" class="banner" hidden></div>
+      <details class="detalle-tecnico" data-detalle="verificar" hidden>
+        <summary>Ver detalle técnico</summary>
+        <pre class="consola" data-consola="verificar"></pre>
+      </details>
+    </div>
+    <div class="siguiente"><button class="btn btn-grande" data-ir="datos">Siguiente: explorar los datos →</button></div>
+  </section>
+
+  <!-- ============ 2. DATOS ============ -->
+  <section id="tab-datos" class="tab" aria-labelledby="t-datos" hidden>
+    <header class="cab">
+      <p class="paso-num">Paso 2 de 5</p>
+      <h2 id="t-datos">Explorar los datos</h2>
+      <p class="intro">Elige qué mirar. Todo se calcula al instante con DuckDB leyendo el lago. Puedes hacer clic en una
+        región del gráfico de abajo para verla sola.</p>
+    </header>
+    <form class="filtros tarjeta" id="filtros">
+      <label>¿Qué quieres ver? <select name="indicador" id="f-indicador"></select></label>
+      <label>¿Dónde? <select name="region" id="f-region"><option value="">Todo el país</option></select></label>
+      <label>Desde <select name="desde" id="f-desde"></select></label>
+      <label>Hasta <select name="hasta" id="f-hasta"></select></label>
+      <button class="btn btn-fantasma" type="button" id="btn-restablecer">Restablecer</button>
+      <span class="tenue chico" id="datos-ms"></span>
+    </form>
+    <div class="tiles" id="datos-tiles"></div>
+    <div class="tarjeta">
+      <h3 id="serie-titulo">Serie semanal</h3>
+      <p class="subtitulo" id="serie-sub"></p>
+      <div class="grafico" id="serie-grafico"></div>
+    </div>
+    <div class="dos-columnas">
+      <div class="tarjeta">
+        <h3>¿Qué regiones tienen más?</h3>
+        <p class="subtitulo">Cifras absolutas, sin dividir por población. Clic en una región para filtrar; otro clic la quita.</p>
+        <div class="grafico" id="ranking-grafico"></div>
+      </div>
+      <div class="tarjeta">
+        <h3>Año por año</h3>
+        <p class="subtitulo" id="anio-sub"></p>
+        <table class="tabla" id="anio-tabla"></table>
+      </div>
+    </div>
+    <div class="siguiente"><button class="btn btn-grande" data-ir="cluster">Siguiente: el clúster →</button></div>
+  </section>
+
+  <!-- ============ 3. CLÚSTER ============ -->
+  <section id="tab-cluster" class="tab" aria-labelledby="t-cluster" hidden>
+    <header class="cab">
+      <p class="paso-num">Paso 3 de 5</p>
+      <h2 id="t-cluster">La consulta en el clúster</h2>
+      <p class="intro">Tres máquinas virtuales trabajan juntas: <strong>nodo0</strong> reparte el trabajo y
+        <strong>nodo1</strong> y <strong>nodo2</strong> procesan. Cada worker descarga su parte desde MinIO, revisa que
+        llegó intacta, la procesa y la borra. Consulta: atenciones respiratorias por semana y región, año 2025.</p>
+    </header>
+
+    <div class="acciones-grandes">
+      <article class="accion">
+        <span class="accion-letra">A</span>
+        <h3>Preparar</h3>
+        <p>Enciende las 3 máquinas, firma las direcciones de descarga y deja todo listo.</p>
+        <button class="btn btn-fantasma" data-tarea="preparar">Preparar · ≈45 s</button>
+      </article>
+      <article class="accion principal">
+        <span class="accion-letra">B</span>
+        <h3>Correr la consulta</h3>
+        <p>Los dos workers procesan 7,8 millones de filas y el resultado se compara con DuckDB.</p>
+        <button class="btn" data-tarea="correr">▶ Correr · ≈30 s</button>
+      </article>
+      <article class="accion">
+        <span class="accion-letra">C</span>
+        <h3>Falla en vivo</h3>
+        <p>La misma consulta, pero se apaga el worker de nodo2 a los 8 segundos. El sistema debe recuperarse solo.</p>
+        <button class="btn btn-alerta" data-tarea="falla">⚡ Provocar falla · ≈40 s</button>
+      </article>
+    </div>
+
+    <div class="progreso" id="progreso" hidden>
+      <div class="progreso-texto"><strong id="progreso-titulo"></strong><span id="progreso-tiempo"></span></div>
+      <div class="progreso-barra"><i id="progreso-relleno"></i></div>
+    </div>
+    <div class="banner" id="cluster-banner" hidden></div>
+
+    <div class="tarjeta">
+      <div class="tarjeta-cab">
+        <h3>Las máquinas</h3>
+        <button class="btn-chico" data-tarea="detener">Apagar clúster</button>
+      </div>
+      <div class="nodos" id="nodos">
+        <div class="nodo nodo-minio"><strong>MinIO</strong><span>el lago (en el notebook)</span></div>
+        <div class="nodo-flecha" aria-hidden="true">datos →</div>
+        <div class="nodo" data-nodo="nodo0"><strong>nodo0</strong><span>coordinador</span><em class="nodo-estado"></em></div>
+        <div class="nodo-flecha" aria-hidden="true">tareas →</div>
+        <div class="nodo-col">
+          <div class="nodo" data-nodo="nodo1"><strong>nodo1</strong><span>worker · 256 MB · 1 CPU</span><em class="nodo-estado"></em></div>
+          <div class="nodo" data-nodo="nodo2"><strong>nodo2</strong><span>worker · 256 MB · 1 CPU</span><em class="nodo-estado"></em></div>
+        </div>
+      </div>
+      <p class="aviso" id="despliegue"></p>
+    </div>
+
+    <div class="tiles" id="cluster-tiles"></div>
+
+    <details class="detalle-tecnico tarjeta" open>
+      <summary>Detalle técnico: salida del clúster</summary>
+      <label class="chico tenue interruptor"><input type="checkbox" id="ver-ssh"> Mostrar también los comandos SSH</label>
+      <pre class="consola consola-alta" data-consola="cluster"><span class="tenue">Aquí aparece lo que va haciendo el clúster.</span></pre>
+    </details>
+    <div class="siguiente"><button class="btn btn-grande" data-ir="comparacion">Siguiente: la comparación →</button></div>
+  </section>
+
+  <!-- ============ 4. COMPARACIÓN ============ -->
+  <section id="tab-comparacion" class="tab" aria-labelledby="t-comp" hidden>
+    <header class="cab">
+      <p class="paso-num">Paso 4 de 5</p>
+      <h2 id="t-comp">¿Cuánto cuesta repartir el trabajo?</h2>
+      <p class="intro">La misma consulta sobre los 8 años (52,1 millones de filas) en distintos motores. Todos dan
+        exactamente el mismo resultado; lo que cambia es el tiempo.</p>
+    </header>
+    <div class="tiles" id="comp-tiles"></div>
+    <div class="tarjeta">
+      <h3>Tiempo de cada motor (mediana)</h3>
+      <ul class="leyenda">
+        <li><i class="muestra" style="background:var(--serie-1)"></i>Clúster propio (máquinas virtuales de 256 MB y 1 CPU)</li>
+        <li><i class="muestra" style="background:var(--gris-ref)"></i>Motores de referencia en un solo equipo</li>
+      </ul>
+      <div class="grafico" id="e3-grafico"></div>
+    </div>
+    <div class="tarjeta">
+      <div class="tarjeta-cab">
+        <div>
+          <h3>Pruébalo en vivo con DuckDB</h3>
+          <p class="subtitulo">Corre la misma consulta leyendo el lago, primero solo 2025 y después los 8 años.</p>
+        </div>
+        <button class="btn" data-tarea="duckdb">▶ Correr DuckDB</button>
+      </div>
+      <div id="duckdb-res" class="tiles tiles-chicas"></div>
+      <details class="detalle-tecnico" data-detalle="duckdb" hidden>
+        <summary>Ver detalle técnico</summary>
+        <pre class="consola" data-consola="duckdb"></pre>
+      </details>
+    </div>
+    <div class="siguiente"><button class="btn btn-grande" data-ir="ia">Siguiente: el asistente con IA →</button></div>
+  </section>
+
+  <!-- ============ 5. IA ============ -->
+  <section id="tab-ia" class="tab" aria-labelledby="t-ia" hidden>
+    <header class="cab">
+      <p class="paso-num">Paso 5 de 5</p>
+      <h2 id="t-ia">Pregúntale al lago</h2>
+      <p class="intro">Escribe una pregunta en español sobre las <strong>atenciones de urgencia en Chile entre 2018 y
+        2025</strong>. La IA corre en este notebook, sin internet, y solo responde sobre estos datos.</p>
+    </header>
+    <div class="ia-grid">
+      <div class="tarjeta ia-chat">
+        <form class="pregunta" id="form-ia">
+          <input id="ia-texto" maxlength="300" autocomplete="off" aria-label="Tu pregunta"
+                 placeholder="Ej.: ¿Qué región tuvo más hospitalizaciones respiratorias en 2024?">
+          <button class="btn btn-grande" id="ia-enviar">Preguntar</button>
+        </form>
+        <div class="hilo" id="hilo" aria-live="polite">
+          <div class="vacio" id="hilo-vacio">
+            <p><strong>¿No sabes qué preguntar?</strong> Prueba con uno de estos ejemplos:</p>
+            <div class="ejemplos" id="ejemplos"></div>
+          </div>
+        </div>
+        <div class="pie-chat"><button class="btn-chico" id="btn-limpiar" type="button" hidden>Limpiar conversación</button></div>
+      </div>
+      <aside class="ia-lado">
+        <div class="tarjeta">
+          <h3>Qué puede responder</h3>
+          <ul class="lista-temas">
+            <li>De qué se trata el proyecto, para qué sirve, qué datos tiene y cómo funciona</li>
+            <li>22 indicadores: respiratorias, influenza, neumonía, COVID-19, infarto, ACV, accidentes de tránsito, salud mental, hospitalizaciones y más</li>
+            <li>Cómo prepararse para el próximo invierno: cuándo sube, cuánto, qué causas, edades y regiones</li>
+            <li>Totales por región y año, y comparar dos años o dos regiones</li>
+            <li>La semana y el mes con más atenciones</li>
+            <li>Ranking de regiones</li>
+            <li>Reparto por grupo de edad y por tipo de establecimiento</li>
+            <li>Qué porcentaje del total representa una causa</li>
+            <li>Hospitalizaciones por cada 100 atenciones</li>
+            <li>Con cuántas semanas de anticipación las consultas anuncian hospitalizaciones</li>
+          </ul>
+          <p class="tenue chico">Cualquier otro tema (deportes, noticias, consejos médicos…) lo rechaza sin contestar.</p>
+        </div>
+        <div class="tarjeta">
+          <h3>Cómo evita inventar</h3>
+          <ol class="pasos-ia">
+            <li>La IA <strong>decide</strong> qué consultar, de una lista cerrada (hasta 3 consultas).</li>
+            <li>El programa <strong>revisa</strong> cada consulta y la calcula con DuckDB.</li>
+            <li>La IA <strong>redacta</strong> la respuesta con esos resultados.</li>
+            <li>Se <strong>verifica</strong> cada número; si uno no cuadra, la IA corrige una vez y, si sigue mal, se muestran las cifras del lago.</li>
+          </ol>
+          <details>
+            <summary class="chico">Evaluación con 49 preguntas (modo agente)</summary>
+            <table class="tabla tabla-compacta" id="e5-tabla"></table>
+          </details>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+</div>
+
+<div id="tooltip" class="tooltip" role="status" hidden></div>
+<div id="avisos" class="avisos" aria-live="assertive"></div>
+<script src="app.js"></script>
+</body>
+</html>

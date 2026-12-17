@@ -1,0 +1,5 @@
+{"motor": "Spark 3.5.3 local[*] (S3A desde MinIO)", "repeticion": 1, "segundos": 11.127, "filas_resultado": 6704, "nucleos": 8}
+{"motor": "Spark 3.5.3 local[*] (S3A desde MinIO)", "repeticion": 2, "segundos": 4.113, "filas_resultado": 6704, "nucleos": 8}
+{"motor": "Spark 3.5.3 local[*] (S3A desde MinIO)", "repeticion": 3, "segundos": 3.018, "filas_resultado": 6704, "nucleos": 8}
+{"motor": "Spark 3.5.3 local[*] (S3A desde MinIO)", "repeticion": 4, "segundos": 2.537, "filas_resultado": 6704, "nucleos": 8}
+{"motor": "Spark 3.5.3 local[*] (S3A desde MinIO)", "repeticion": 5, "segundos": 2.409, "filas_resultado": 6704, "nucleos": 8}

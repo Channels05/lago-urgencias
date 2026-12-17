@@ -1,0 +1,16 @@
+  [+30.0 s] VM nodo2 congelada (monitor QEMU: stop)
+$ coordinator.py --workers nodo1=10.0.2.2:9001 nodo2=10.0.2.2:9002 --consulta serie_semanal --timeout 60.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta falla_congelado --filtro id_causa=2
+[distribuido | serie_semanal {'id_causa': '2'} | 128 tareas | p = 2]
+  t-0044 13-metropolitana_2020.csv.gz en nodo2 (intento 1): worker_caido -> sin respuesta en 60.0 s (timeout)
+  workers caídos: nodo2
+  COMPLETO: 6704 filas de resultado, suma 33,622,302 | reintentos 1 | t_total 176.740 s
+  (tiempo visto desde el anfitrión, con SSH: 176.87 s)
+  comparación con DuckDB sobre Parquet: IDÉNTICO (6704 filas) -> cluster_falla_congelado_20261207_190117.csv
+  VM nodo2 reanudada (monitor QEMU: cont)
+  últimas líneas del log de nodo2 (lo que hizo al despertar):
+    18:58:47 [nodo2] t-0038 07-maule_2020.csv.gz: 382044 filas en 1.672 s (+0.033 s de descarga)
+    18:58:48 [nodo2] t-0040 09-la-araucania_2020.csv.gz: 246437 filas en 1.186 s (+0.022 s de descarga)
+    18:58:48 [nodo2] t-0042 11-aysen_2020.csv.gz: 41583 filas en 0.245 s (+0.013 s de descarga)
+    18:58:49 [nodo2] t-0043 12-magallanes_2020.csv.gz: 48696 filas en 0.228 s (+0.012 s de descarga)
+  workers reiniciados
+Evidencia: evidencias\cluster_falla_congelado_minio_20261207_1858.log

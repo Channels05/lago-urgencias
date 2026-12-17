@@ -1,0 +1,38 @@
+E2 granularidad | 5 repeticiones | 2026-11-24 19:59
+  region            17 archivos, 2.23 MB, particionar mediana 4.4 s
+    nodo2: 17 particiones verificadas (3.3 s)
+    rep 1 local       t_total   2.610 s | idéntico | código 0
+    rep 1 distribuido t_total   1.559 s | idéntico | código 0
+    rep 2 local       t_total   2.580 s | idéntico | código 0
+    rep 2 distribuido t_total   1.582 s | idéntico | código 0
+    rep 3 local       t_total   2.649 s | idéntico | código 0
+    rep 3 distribuido t_total   1.578 s | idéntico | código 0
+    rep 4 local       t_total   2.558 s | idéntico | código 0
+    rep 4 distribuido t_total   1.625 s | idéntico | código 0
+    rep 5 local       t_total   2.551 s | idéntico | código 0
+    rep 5 distribuido t_total   1.513 s | idéntico | código 0
+  region-anio       49 archivos, 2.25 MB, particionar mediana 5.0 s
+    nodo2: 49 particiones verificadas (3.1 s)
+    rep 1 local       t_total   8.437 s | idéntico | código 0
+    rep 1 distribuido t_total   5.315 s | idéntico | código 0
+    rep 2 local       t_total   8.982 s | idéntico | código 0
+    rep 2 distribuido t_total   5.181 s | idéntico | código 0
+    rep 3 local       t_total   9.358 s | idéntico | código 0
+    rep 3 distribuido t_total   5.359 s | idéntico | código 0
+    rep 4 local       t_total   9.093 s | idéntico | código 0
+    rep 4 distribuido t_total   5.092 s | idéntico | código 0
+    rep 5 local       t_total   8.662 s | idéntico | código 0
+    rep 5 distribuido t_total   5.385 s | idéntico | código 0
+  region-semana   2444 archivos, 3.27 MB, particionar mediana 34.7 s
+    nodo2: 2444 particiones verificadas (23.1 s)
+    rep 1 local       t_total   3.190 s | idéntico | código 0
+    rep 1 distribuido t_total   8.240 s | idéntico | código 0
+    rep 2 local       t_total   3.273 s | idéntico | código 0
+    rep 2 distribuido t_total   8.553 s | idéntico | código 0
+    rep 3 local       t_total   3.285 s | idéntico | código 0
+    rep 3 distribuido t_total   8.521 s | idéntico | código 0
+    rep 4 local       t_total   3.260 s | idéntico | código 0
+    rep 4 distribuido t_total   8.397 s | idéntico | código 0
+    rep 5 local       t_total   3.396 s | idéntico | código 0
+    rep 5 distribuido t_total   8.604 s | idéntico | código 0
+Resultados: resultados\E2_particionado.csv, resultados\E2_cluster.jsonl | evidencia: evidencias\E2_20261124_1959.log

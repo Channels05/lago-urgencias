@@ -1,0 +1,39 @@
+{
+  "fecha_registro": "2026-11-24T20:33:51",
+  "sistema_operativo": "Windows-11-10.0.26300-SP0",
+  "cpu": {
+    "modelo": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "nucleos_fisicos": 4,
+    "nucleos_logicos": 8,
+    "frecuencia_mhz": 2419.0
+  },
+  "ram_gb": 15.8,
+  "almacenamiento": {
+    "unidad": "D:\\",
+    "total_gb": 295.6,
+    "libre_gb": 11.2,
+    "tipo": "WDC PC SN730 SDBPNTY-512G-1027 (SSD)"
+  },
+  "gpu": "Virtual Display Device; Intel(R) Iris(R) Xe Graphics",
+  "plan_energia": "GUID de plan de energía: 381b4222-f694-41f0-9685-ff5bb260df2e  (Equilibrado)",
+  "python": {
+    "version": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "ejecutable": "C:\\Python314\\python.exe"
+  },
+  "librerias": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "matplotlib": "3.10.9",
+    "seaborn": "0.13.2",
+    "psutil": "7.2.2",
+    "dask": "2026.3.0",
+    "distributed": null,
+    "pyarrow": "24.0.0",
+    "pyspark": null
+  },
+  "qemu": {
+    "ejecutable": "C:\\Program Files\\qemu\\qemu-system-x86_64.exe",
+    "version": "QEMU emulator version 11.0.0 (v11.0.0-12122-ga4bb4b10c9)",
+    "aceleradores": "Accelerators supported in QEMU binary:\ntcg\nwhpx"
+  }
+}

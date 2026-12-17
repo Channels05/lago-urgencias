@@ -1,0 +1,37 @@
+# Discos e imágenes de las VM (pesan GB; se recrean con los scripts)
+*.qcow2
+*.iso
+*.img
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Datos: descargas del DEIS y particiones (se regeneran con herramientas/particionar.py)
+datos/crudos/*
+datos/particiones/*
+!datos/*/.gitkeep
+
+# Claves y secretos: nunca al repo
+*.pem
+id_*
+!id_*.pub
+.env
+
+# Contraseñas aleatorias de root de las VM (solo locales)
+credenciales_locales.txt
+
+# Salida de error de QEMU (avisos locales)
+cluster/registros/*.err
+
+# HTML intermedio del informe (se regenera)
+informe/informe_proyecto.html
+
+# Carpeta de trabajo de las pruebas locales (se regenera)
+pruebas/trabajo/
+
+# Datos de los experimentos (se regeneran)
+datos/e1/
+resultados/.fin_medicion

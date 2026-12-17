@@ -1,0 +1,15 @@
+motor,repeticion,segundos,identico
+"DuckDB, Parquet local",1,0.28,True
+"DuckDB, Parquet local",2,0.282,True
+"DuckDB, Parquet local",3,0.281,True
+"DuckDB, Parquet desde MinIO",1,1.214,True
+"DuckDB, Parquet desde MinIO",2,1.531,True
+"DuckDB, Parquet desde MinIO",3,1.306,True
+"Pandas + pyarrow, Parquet local",1,1.504,True
+"Pandas + pyarrow, Parquet local",2,1.406,True
+"Pandas + pyarrow, Parquet local",3,1.326,True
+Spark local[*] desde MinIO,1,11.665,True
+Spark local[*] desde MinIO,2,3.411,True
+Spark local[*] desde MinIO,3,2.89,True
+"Clúster propio, 2 worker(s) en VM (csv.gz desde MinIO)",1,161.159,True
+"Clúster propio, 1 worker(s) en VM (csv.gz desde MinIO)",1,209.765,True

@@ -1,0 +1,6 @@
+$ coordinator.py --workers nodo1=10.0.2.2:9001 nodo2=10.0.2.2:9002 --consulta serie_semanal --timeout 5.0 --salida /home/alumno/resultado.csv --log /home/alumno/intentos.jsonl --etiqueta dos_workers --filtro categoria=Respiratoria
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 2]
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 0 | t_total 5.141 s
+  (tiempo visto desde el anfitrión, con SSH: 5.77 s)
+  comparación con Pandas: IDÉNTICO (2444 filas) -> cluster_dos_workers_20261124_193956.csv
+Evidencia: evidencias\cluster_correr_20261124_1939.log

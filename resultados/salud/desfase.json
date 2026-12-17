@@ -1,0 +1,23 @@
+{
+ "generado": "2026-12-14T17:00:12",
+ "replicas": 2000,
+ "bloque_semanas": 8,
+ "semilla": 7,
+ "semanas": 416,
+ "desde": "2018-01-08",
+ "hasta": "2025-12-22",
+ "atenciones": 33539325,
+ "hospitalizaciones": 574921,
+ "r_simulacion_sin_desfase": [
+  0.985,
+  0.971,
+  0.931,
+  0.883,
+  0.831
+ ],
+ "versiones": {
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "duckdb": "1.5.5"
+ }
+}

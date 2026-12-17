@@ -1,0 +1,5 @@
+Esquema region: 17 particiones, 449,806 filas (verificadas en el anfitrión)
+  nodo0: 17 particiones verificadas (3.3 s)
+  nodo1: 17 particiones verificadas (3.1 s)
+  nodo2: 17 particiones verificadas (3.6 s)
+  workers iniciados en nodo1 y nodo2 (puerto 9000)

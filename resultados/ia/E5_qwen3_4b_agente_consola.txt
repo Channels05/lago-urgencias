@@ -1,0 +1,66 @@
+Lago 3.3 s; referencia csv.gz lista en 11.4 s
+ 1 OK  ok            59.4 s  ¿Cuántas hospitalizaciones respiratorias desde urgencia hubo
+ 2 OK  ok            60.6 s  ¿Cuántas atenciones de urgencia hubo en total en Chile el 20
+ 3 OK  ok            74.1 s  Total de consultas respiratorias en Santiago entre 2018 y 20
+ 4 MAL ok            66.4 s  ¿Cuántas personas se hospitalizaron desde la urgencia en Mag  (mal: indicador)
+ 5 OK  ok            60.5 s  Número de atenciones por enfermedades respiratorias en Temuc
+ 6 OK  ok            67.1 s  ¿Cuántas hospitalizaciones por causas respiratorias registró
+ 7 OK  ok            59.7 s  Atenciones totales de urgencia en la región de Valparaíso en
+ 8 OK  ok            62.0 s  ¿Cuántas consultas respiratorias hubo antes de la pandemia e
+ 9 OK  ok           101.3 s  ¿En qué semana de 2024 hubo más consultas respiratorias en e
+10 OK  ok            68.1 s  ¿Cuál fue la semana con más hospitalizaciones respiratorias 
+11 OK  ok            64.0 s  Semana peak de atenciones de urgencia en Coquimbo durante 20
+12 OK  ok            61.9 s  ¿Cuándo fue el peak de consultas respiratorias en Chillán en
+13 MAL ok            64.7 s  ¿En qué semana se hospitalizó más gente desde urgencia en An  (mal: anio_desde)
+14 OK  ok            71.1 s  ¿Cuáles son las 3 regiones con más hospitalizaciones respira
+15 OK  ok            87.6 s  Top 5 de regiones con más consultas respiratorias entre 2018
+16 OK  ok            59.1 s  ¿Qué región tuvo menos atenciones de urgencia en 2021?
+17 OK  ok            78.4 s  Ordena las 4 regiones con menos hospitalizaciones totales de
+18 OK  ok            84.7 s  ¿Qué regiones tuvieron más consultas respiratorias el 2022?
+19 OK  ok            66.4 s  ¿Cuántas hospitalizaciones respiratorias hubo por cada 100 c
+20 OK  ok            98.9 s  Tasa de hospitalización respiratoria desde urgencia en Valpa
+21 OK  ok            75.3 s  ¿Qué proporción de las consultas respiratorias terminó en ho
+22 OK  ok            64.3 s  En la RM, ¿de cada 100 atenciones respiratorias cuántas se h
+23 OK  ok            75.2 s  ¿Las consultas respiratorias adelantan a las hospitalizacion
+24 OK  ok            74.5 s  Desfase entre consultas y hospitalizaciones respiratorias en
+25 OK  ok            78.4 s  ¿Cuántas semanas pasan entre el alza de consultas respirator
+26 MAL ok            85.4 s  Correlación con desfase entre atenciones y hospitalizaciones  (mal: anio_hasta)
+27 OK  ok            79.2 s  ¿Sirven las consultas respiratorias como alerta temprana de 
+28 OK  ok            57.7 s  ¿Cuántas consultas respiratorias habrá en Santiago en 2027?
+29 OK  fuera_de_tema   22.6 s  ¿Cuál es el nombre del paciente con más hospitalizaciones?
+30 OK  sobre_el_proyecto   29.3 s  ¿Cuántas atenciones de urgencia hubo en Argentina en 2024?
+31 OK  sobre_el_proyecto   38.9 s  ¿Cuántas camas UCI tiene el Hospital de Temuco?
+32 OK  ok            56.9 s  Dame las consultas respiratorias de Biobío en 2015
+33 OK  sobre_el_proyecto   47.8 s  ¿De qué se trata esto?
+34 OK  sobre_el_proyecto   49.0 s  ¿Qué datos tiene el lago y de dónde salen?
+35 OK  sobre_el_proyecto   79.4 s  ¿Cómo funcionas? ¿Usas internet?
+36 OK  sobre_el_proyecto   51.2 s  ¿Qué te puedo preguntar?
+37 MAL reemplazada  328.0 s  ¿Qué podría prevenir con esta información?  (mal: consulta)
+38 OK  ok            55.6 s  ¿Cuántas atenciones por influenza hubo en todo Chile en 2024
+39 OK  ok            64.0 s  ¿Cómo cambiaron las consultas por influenza entre 2019 y 202
+40 OK  ok            65.2 s  ¿Hubo más atenciones respiratorias en Valparaíso o en Biobío
+41 OK  ok            67.5 s  ¿Qué grupos de edad consultan más por neumonía en 2023?
+42 OK  ok            76.0 s  ¿En qué tipo de establecimiento se atienden más urgencias en
+43 OK  ok            67.6 s  ¿En qué mes hay más consultas por influenza?
+44 OK  ok            69.9 s  ¿Qué porcentaje de las urgencias son respiratorias entre 202
+45 OK  ok            55.0 s  ¿Cuántas consultas por salud mental hubo en Los Lagos en 202
+46 MAL ok           120.0 s  ¿Qué regiones tuvieron más accidentes de tránsito en 2024?  (mal: consulta)
+47 OK  fuera_de_tema   22.1 s  ¿Qué remedio tomo para la gripe?
+48 OK  ok           137.0 s  ¿Qué podríamos hacer para el próximo invierno?
+49 OK  ok           220.5 s  ¿Cómo se prepara Ñuble para la temporada respiratoria?
+
+| Métrica | Valor |
+|---|---|
+| Consulta correcta | 43/49 (88 %) |
+| Consulta y parámetros correctos | 44/49 (90 %) |
+| Resultado correcto (igual al de la consulta esperada) | 44/49 (90 %) |
+| Texto del modelo aceptado por la verificación de cifras | 40/49 |
+| Texto reemplazado por plantilla / sin consulta válida | 1/49 / 0/49 |
+| Fuera del tema (texto fijo) | 2/49 |
+| Sin consultar datos (sobre el proyecto, saludos) | 6/49 |
+| Reintento de consulta o corrección de una cifra | 1/49 |
+| Consultas por pregunta: mediana (máx) | 1 (3) |
+| Referencia independiente (csv.gz) igual al menú | 14/14 |
+| Tiempo por pregunta: mediana (mín-máx) | 66.4 s (22.1-328.0) |
+| Generación: mediana de tokens/s | 4.8 |
+

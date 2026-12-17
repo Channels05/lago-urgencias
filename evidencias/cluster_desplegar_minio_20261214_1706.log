@@ -1,0 +1,5 @@
+Modo MinIO: 128 particiones, 52,101,108 filas; URLs para 10.0.2.2:9100 generadas 2026-12-14T17:06:20 (vencen en 24 h)
+  nodo0: motor copiado; descarga de prueba desde MinIO: 13-metropolitana_2023.csv.gz True 12.4 MB en 0.23 s (0.9 s)
+  nodo1: motor copiado; descarga de prueba desde MinIO: 13-metropolitana_2023.csv.gz True 12.4 MB en 0.24 s (1.0 s)
+  nodo2: motor copiado; descarga de prueba desde MinIO: 13-metropolitana_2023.csv.gz True 12.4 MB en 0.23 s (1.0 s)
+  workers iniciados en nodo1 y nodo2 (puerto 9000), leyendo desde MinIO

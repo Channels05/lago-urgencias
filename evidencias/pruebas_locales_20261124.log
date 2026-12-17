@@ -1,0 +1,75 @@
+Referencia Pandas desde urgencias_chile_2024_2026.csv ...
+
+=== 1 normal (3 workers, réplica 2): OK
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 3]
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 0 | t_total 1.766 s
+
+=== 3 total sin filtro = 57,634,848: OK
+[distribuido | total  | 49 tareas | p = 3]
+  COMPLETO: 1 filas de resultado, suma 57,634,848 | reintentos 0 | t_total 1.247 s
+
+=== 2 local (secuencial, p = 1): OK
+[local | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 1]
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 0 | t_total 3.819 s
+
+=== 4 worker caído (nodo2 en su 3.a tarea): OK
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 3]
+  t-0007 atacama_2025.csv.gz en nodo2 (intento 1): worker_caido -> error de conexión: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+  workers caídos: nodo2
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 1 | t_total 1.928 s
+
+=== 5 worker congelado (nodo1, 6 s con timeout de 2 s): OK
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 3]
+  t-0003 arica-y-parinacota_2024.csv.gz en nodo1 (intento 1): worker_caido -> sin respuesta en 2.0 s (timeout)
+  workers caídos: nodo1
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 1 | t_total 2.255 s
+
+=== 6 particiones corruptas (las 32 réplicas de nodo3): OK
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 3]
+  t-0002 antofagasta_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: antofagasta_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0004 arica-y-parinacota_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: arica-y-parinacota_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0005 arica-y-parinacota_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: arica-y-parinacota_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0007 atacama_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: atacama_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0008 atacama_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: atacama_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0010 aysen_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: aysen_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0011 aysen_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: aysen_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0013 biobio_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: biobio_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0014 biobio_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: biobio_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0016 coquimbo_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: coquimbo_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0017 coquimbo_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: coquimbo_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0019 la-araucania_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: la-araucania_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0020 la-araucania_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: la-araucania_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0022 los-lagos_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: los-lagos_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0023 los-lagos_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: los-lagos_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0025 los-rios_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: los-rios_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0026 los-rios_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: los-rios_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0028 magallanes_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: magallanes_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0029 magallanes_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: magallanes_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0031 maule_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: maule_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0032 maule_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: maule_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0034 metropolitana_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: metropolitana_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0035 metropolitana_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: metropolitana_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0037 o-higgins_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: o-higgins_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0038 o-higgins_2026.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: o-higgins_2026.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0040 tarapaca_2024.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: tarapaca_2024.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0041 tarapaca_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: tarapaca_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0043 valparaiso_2024.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: valparaiso_2024.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0044 valparaiso_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: valparaiso_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0046 nuble_2024.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: nuble_2024.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  t-0047 nuble_2025.csv.gz en nodo3 (intento 1): rechazo -> particion_invalida: nuble_2025.csv.gz: SHA-256 no coincide (archivo alterado o truncado)
+  COMPLETO: 2444 filas de resultado, suma 15,368,732 | reintentos 31 | t_total 3.009 s
+
+=== 7 sin réplica + caída -> INCOMPLETO: OK
+[distribuido | serie_semanal {'categoria': 'Respiratoria'} | 49 tareas | p = 3]
+  t-0001 antofagasta_2025.csv.gz en nodo2 (intento 1): worker_caido -> error de conexión: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+  workers caídos: nodo2
+  RESULTADO INCOMPLETO: faltan 16 tareas (t-0001, t-0004, t-0007, t-0010, t-0013...). No se informa una suma parcial. t_total 1.278 s
+
+Resumen:
+  OK    1 normal (3 workers, réplica 2)
+  OK    3 total sin filtro = 57,634,848
+  OK    2 local (secuencial, p = 1)
+  OK    4 worker caído (nodo2 en su 3.a tarea)
+  OK    5 worker congelado (nodo1, 6 s con timeout de 2 s)
+  OK    6 particiones corruptas (las 32 réplicas de nodo3)
+  OK    7 sin réplica + caída -> INCOMPLETO

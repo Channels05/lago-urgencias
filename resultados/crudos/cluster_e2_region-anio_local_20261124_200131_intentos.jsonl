@@ -1,0 +1,1 @@
+{"fecha": "2026-11-24T20:01:31", "etiqueta": "e2_region-anio_local", "escenario": "local", "consulta": "serie_semanal", "filtro": {"categoria": "Respiratoria"}, "esquema": "region-anio", "timeout": 5.0, "estado": "completo", "p": 1, "tareas": 49, "reintentos": 0, "descartadas": 0, "workers_caidos": [], "t_total": 8.436675192999985, "intentos": []}

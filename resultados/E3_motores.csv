@@ -1,0 +1,31 @@
+motor,repeticion,segundos,identico
+"DuckDB, Parquet local",1,0.292,True
+"DuckDB, Parquet local",2,0.287,True
+"DuckDB, Parquet local",3,0.287,True
+"DuckDB, Parquet local",4,0.28,True
+"DuckDB, Parquet local",5,0.299,True
+"DuckDB, Parquet desde MinIO",1,1.708,True
+"DuckDB, Parquet desde MinIO",2,0.965,True
+"DuckDB, Parquet desde MinIO",3,0.904,True
+"DuckDB, Parquet desde MinIO",4,0.922,True
+"DuckDB, Parquet desde MinIO",5,0.918,True
+"Pandas + pyarrow, Parquet local",1,1.534,True
+"Pandas + pyarrow, Parquet local",2,1.557,True
+"Pandas + pyarrow, Parquet local",3,1.485,True
+"Pandas + pyarrow, Parquet local",4,1.507,True
+"Pandas + pyarrow, Parquet local",5,1.474,True
+Spark local[*] desde MinIO,1,11.127,True
+Spark local[*] desde MinIO,2,4.113,True
+Spark local[*] desde MinIO,3,3.018,True
+Spark local[*] desde MinIO,4,2.537,True
+Spark local[*] desde MinIO,5,2.409,True
+"Clúster propio, 1 worker(s) en VM (csv.gz desde MinIO)",1,201.444,True
+"Clúster propio, 2 worker(s) en VM (csv.gz desde MinIO)",1,116.115,True
+"Clúster propio, 2 worker(s) en VM (csv.gz desde MinIO)",2,175.4,True
+"Clúster propio, 1 worker(s) en VM (csv.gz desde MinIO)",2,247.976,True
+"Clúster propio, 1 worker(s) en VM (csv.gz desde MinIO)",3,227.466,True
+"Clúster propio, 2 worker(s) en VM (csv.gz desde MinIO)",3,178.009,True
+"Clúster propio, 2 worker(s) en VM (csv.gz desde MinIO)",4,155.354,True
+"Clúster propio, 1 worker(s) en VM (csv.gz desde MinIO)",4,258.78,True
+"Clúster propio, 1 worker(s) en VM (csv.gz desde MinIO)",5,273.53,True
+"Clúster propio, 2 worker(s) en VM (csv.gz desde MinIO)",5,153.844,True
