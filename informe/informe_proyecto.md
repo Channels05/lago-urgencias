@@ -2,6 +2,8 @@
 
 Felipe Canales Huerta — Infraestructura para Ciencia de Datos (INFB6074), UTEM, segundo semestre de 2026
 
+Repositorio con el código, los datos preparados, los resultados y las evidencias: https://github.com/Channels05/lago-urgencias
+
 <!-- BORRADOR (16-dic-2026). Las 5 partes marcadas «Borrador de Claude» las escribió Claude a pedido de Felipe; falta su revisión. -->
 
 ## 1. Resumen
@@ -156,6 +158,26 @@ repartidos en varias máquinas y moverlos cuesta más que procesarlos donde est�
 Arrow sobre Parquet, y correr en máquinas físicas distintas. El reparto de tareas y la reasignación que se construyeron
 aquí siguen sirviendo igual.
 
+<!-- Borrador de Claude (17-dic-2026), por revisar: ver DECLARACION_IA.md -->
+**E5. Asistente con IA.** La IA no calcula. Lee la pregunta y elige una de 11 consultas sobre 22 indicadores, con sus
+parámetros; el programa la ejecuta con DuckDB sobre el Parquet del lago, y la IA redacta la respuesta con ese resultado.
+Antes de mostrarla, el programa revisa que cada cifra del texto esté en el resultado; si alguna no está, reemplaza el
+texto por una plantilla. Se usó `qwen3:4b` en Ollama, solo con CPU, una corrida y temperatura 0.
+
+| | 49 preguntas de ajuste | 12 preguntas nuevas |
+|---|---|---|
+| Resultado correcto (igual al de la consulta esperada) | 45 (92 %) | 10 |
+| Tiempo por respuesta, mediana | 34,8 s | 29,5 s |
+
+- De las 49 respuestas, 37 pasaron la verificación de cifras con el texto del modelo y 2 se reemplazaron por la
+  plantilla. Otras 9 no necesitaban datos (saludos o preguntas sobre el proyecto) y 1 recibió el texto fijo de «fuera
+  del tema».
+- Una referencia independiente, calculada sobre los csv.gz, dio lo mismo que el menú de consultas en 14 de 14 casos.
+- Cuando falla no inventa cifras: consulta algo distinto de lo pedido, como las hospitalizaciones por COVID en vez del
+  total, o se equivoca de región con ciudades que no están en sus instrucciones (Rancagua, Coyhaique).
+- Acortar sus instrucciones a la mitad bajó la mediana de 66 a 35 s por respuesta, con un acierto similar (55 de 61
+  preguntas, antes 54). Detalle en `resultados/ia/E5_instrucciones_cortas.md`.
+
 ## 9. Análisis de fallas
 
 En todas las pruebas el resultado fue completo e idéntico a la referencia.
@@ -307,14 +329,19 @@ para separar la demanda de la capacidad.
 
 ## 13. Referencias, declaración de IA y anexos
 
-- DEIS, Ministerio de Salud de Chile. *Datos abiertos: Atenciones de Urgencia y Egresos Hospitalarios*. deis.minsal.cl
+- DEIS, Ministerio de Salud de Chile. *Datos abiertos: Atenciones de Urgencia y Egresos Hospitalarios*.
+  https://deis.minsal.cl (sección «Datos Abiertos»; archivos descargados el 26-nov-2026 desde
+  https://repositoriodeis.minsal.cl, con su SHA-256 en `datos/FUENTES.md`).
 - Dean, J. y Ghemawat, S. (2004). *MapReduce: Simplified Data Processing on Large Clusters*. OSDI.
-- Kleppmann, M. *Designing Data-Intensive Applications*. O'Reilly.
+- Kleppmann, M. (2017). *Designing Data-Intensive Applications*. O'Reilly.
 - Künsch, H. R. (1989). *The Jackknife and the Bootstrap for General Stationary Observations*. Annals of Statistics.
-- Documentación de MinIO, Apache Spark, DuckDB, QEMU y Ollama.
+- Qwen Team (2025). *Qwen3 Technical Report*. arXiv:2505.09388.
+- Documentación consultada entre noviembre y diciembre de 2026: MinIO (https://min.io/docs), Apache Spark
+  (https://spark.apache.org/docs), DuckDB (https://duckdb.org/docs), QEMU (https://www.qemu.org/docs) y Ollama
+  (https://github.com/ollama/ollama/tree/main/docs).
 
 Declaración de uso de IA: `DECLARACION_IA.md`. Decisiones del proyecto: `DECISIONES.md`. Registros de las corridas:
-`evidencias/`.
+`evidencias/`. Todo en https://github.com/Channels05/lago-urgencias.
 
 **Anexo A. Las tres VM del clúster encendidas a la vez.** Captura tomada desde el monitor de QEMU con
 `cluster/capturar_evidencia.py`; bajo cada nombre van el proceso QEMU en Windows, su hora de inicio y la memoria que usa.

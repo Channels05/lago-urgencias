@@ -21,6 +21,7 @@ Se usó Claude (Anthropic) como asistente, con el mismo reparto que en la Guía 
 | E3 definitivo: `medir_definitivo.py`, `speedup.py`, ejecución de la serie y su resumen en el informe | Claude (14-dic-2026) |
 | Elección del período, volumen, formato, réplica, granularidad y parámetros (`DECISIONES.md`) | Felipe. El «Por qué» de D1 sale de sus respuestas, redactado con ayuda de Claude. Los de D2 a D12 son un borrador de Claude (14-dic-2026), a pedido de Felipe, que Felipe debe revisar |
 | Partes de análisis del informe: resumen, por qué el clúster es más lento que DuckDB, elección del timeout, lectura del resultado de salud y conclusiones | Borrador de Claude (16-dic-2026), a pedido de Felipe, con las cifras de las mediciones. Felipe debe revisarlo y ajustarlo con su propia lectura antes de entregar |
+| Informe, 17-dic-2026: párrafo de resultados de la IA (E5) en la sección 8, enlace al repositorio y referencias completas (URLs, años, informe técnico de Qwen3) | Borrador de Claude, a pedido de Felipe; por revisar |
 | Revisión final del informe y de las decisiones; presentación oral | Felipe |
 
 Actualizar esta tabla con cada parte nueva (worker, coordinador, experimentos, gráficos).
