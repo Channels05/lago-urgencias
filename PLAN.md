@@ -174,7 +174,7 @@ región-semana 67 s (2.444 archivos). Las particiones muy finas ya tienen su cos
 ## Fase 5 — Análisis de salud (2 días, Felipe)
 - [x] **Hecho el 14-dic-2026** con `herramientas/analizar_desfase.py` y `graficar_desfase.py` (detalle en
       `resultados/salud/RESUMEN.md`): las atenciones y las hospitalizaciones se mueven casi juntas; la anticipación
-      es débil, de alrededor de 1 semana. Falta la interpretación de Felipe (sección 10 del informe).
+      es débil, de alrededor de 1 semana. Interpretación en la sección 10 del informe (borrador de Claude, Felipe la revisa).
 - [x] Serie semanal de atenciones y hospitalizaciones respiratorias por región.
 - [x] Correlación cruzada con desfase de 0 a 4 semanas: ¿con cuántas semanas de anticipación se mueve
       la urgencia respecto de la hospitalización? ¿cambia por región o por grupo de edad?
